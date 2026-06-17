@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — ArcStudio Luxury House Designs</title>
+<meta name="description" content="Browse ArcStudio's complete portfolio of luxury villa blueprints, modern residences, and Mediterranean masterpieces.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        gold: { DEFAULT: '#c5a880', light: '#dcc8a8', dark: '#a88b5e' },
+        slate: { 950: '#090d16', 900: '#0f172a', 800: '#1e293b', 700: '#334155' }
+      }
+    }
+  }
+}
+</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+(function(){var t=localStorage.getItem('arcstudio-theme');if(t==='dark'){document.documentElement.classList.add('dark');}var l=localStorage.getItem('arcstudio-lang');if(l==='ar'){document.documentElement.setAttribute('dir','rtl');document.documentElement.setAttribute('lang','ar');}})();
+</script>
+</head>
+<body>
+<div class="arc-bg-lines">
+  <div class="glow-line gl-line-1"></div>
+  <div class="glow-line gl-line-2"></div>
+  <div class="glow-line gl-line-3"></div>
+  <div class="glow-line gl-line-4"></div>
+  <div class="glow-line gl-line-5"></div>
+  <div class="glow-line gl-line-6"></div>
+  <div class="glow-line gl-line-7"></div>
+</div>
+
+<header class="arc-header">
+  <div class="arc-header-inner">
+    <a href="index.html" class="arc-logo"><span>Arc</span>Studio</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <nav class="arc-nav" id="arcNav">
+      <div class="lg:hidden flex items-center justify-center gap-4 px-3 py-3 border-b border-[var(--arc-border)]">
+        <button class="lang-toggle" aria-label="Toggle language" style="position:static;width:auto;height:auto;padding:6px 14px;border-radius:8px;font-size:0.8rem;">AR</button>
+        <span class="text-xs text-[var(--arc-text-secondary)]">|</span>
+        <button class="theme-toggle" aria-label="Toggle theme" style="position:static;width:auto;height:auto;padding:6px 14px;border-radius:8px;"><i class="fas fa-moon"></i></button>
+      </div>
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a>
+      <a href="wizard.html" data-i18n="nav.designRequest">Design Request</a>
+      <a href="architects.html" data-i18n="nav.architects">Architects</a>
+      <a href="pricing.html" data-i18n="nav.pricing">Pricing</a>
+      <a href="dashboard.html" data-i18n="nav.dashboard">Dashboard</a>
+      <a href="blog.html" data-i18n="nav.blog">Blog</a>
+      <div class="lg:hidden flex flex-col gap-2 px-3 pt-3 mt-2 border-t border-[var(--arc-border)]">
+        <a href="login.html" class="btn-ghost text-center w-full" data-i18n="header.signIn">Sign In</a>
+        <a href="register.html" class="btn-primary text-center w-full" data-i18n="header.register">Register</a>
+      </div>
+    </nav>
+    <div class="arc-header-actions hidden lg:flex">
+      <button class="lang-toggle" id="langToggle" aria-label="Toggle language">AR</button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+      <a href="login.html" class="btn-ghost" data-i18n="header.signIn">Sign In</a>
+      <a href="register.html" class="btn-primary" data-i18n="header.register">Register</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="arc-section relative z-10 pt-20">
+    <div class="arc-container">
+      <div class="mb-3"><button class="back-btn" data-i18n="back.toPortfolio"><i class="fas fa-arrow-left"></i> Back to Portfolio</button></div>
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-10">
+        <div>
+          <h1 class="section-title" data-i18n="portfolio.title">Design <span class="gold-text">Portfolio</span></h1>
+          <p class="section-subtitle" data-i18n="portfolio.subtitle">Browse 140+ luxury blueprints and floor plans. Filter by architectural style, size, or room count.</p>
+        </div>
+        <a href="wizard.html" class="btn-primary px-6 py-2.5 text-sm whitespace-nowrap" data-i18n="portfolio.requestBtn"><i class="fas fa-plus mr-2"></i>Request Custom Design</a>
+      </div>
+
+      <div class="flex flex-wrap gap-3 mb-8">
+        <button class="portfolio-filter-btn active" data-filter="all" data-i18n="portfolio.filterAll">All Styles</button>
+        <button class="portfolio-filter-btn" data-filter="modern" data-i18n="portfolio.filterModern">Modern Contemporary</button>
+        <button class="portfolio-filter-btn" data-filter="mediterranean" data-i18n="portfolio.filterMediterranean">Mediterranean Revival</button>
+        <button class="portfolio-filter-btn" data-filter="minimalist" data-i18n="portfolio.filterMinimalist">Minimalist</button>
+        <button class="portfolio-filter-btn" data-filter="tropical" data-i18n="portfolio.filterTropical">Tropical Modern</button>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="portfolio-card arc-card p-5" data-style="modern" data-size="medium" data-rooms="4">
+          <div class="arc-card-image-frame mb-4 h-52"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop" alt="Villa Azure" class="w-full h-full object-cover"></div>
+          <span class="arc-badge mb-2 inline-block" data-i18n="portfolio.filterModern">Modern Contemporary</span>
+          <h3 class="text-xl font-semibold mb-1" data-i18n="portfolio.card1.title">Villa Azure</h3>
+          <p class="text-sm text-[var(--arc-text-secondary)] mb-2" data-i18n="portfolio.card1.specs">4 BR · 3,850 sq ft · Infinity Pool · Smart Home Ready</p>
+          <div class="flex items-center gap-1 text-amber-500 text-sm mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span class="text-[var(--arc-text-secondary)] ml-1">(24)</span></div>
+          <div class="flex items-center justify-between">
+            <span class="text-sm font-semibold gold-text" data-i18n="portfolio.card1.price">$4,900</span>
+            <a href="design-single.html?id=azure" class="text-gold text-sm font-medium hover:underline" data-i18n="portfolio.card1.action">View Details <i class="fas fa-arrow-right ml-1"></i></a>
+          </div>
+        </div>
+        <div class="portfolio-card arc-card p-5" data-style="mediterranean" data-size="large" data-rooms="5">
+          <div class="arc-card-image-frame mb-4 h-52"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&h=400&fit=crop" alt="Casa Mare" class="w-full h-full object-cover"></div>
+          <span class="arc-badge mb-2 inline-block" data-i18n="portfolio.filterMediterranean">Mediterranean Revival</span>
+          <h3 class="text-xl font-semibold mb-1" data-i18n="portfolio.card2.title">Casa Mare</h3>
+          <p class="text-sm text-[var(--arc-text-secondary)] mb-2" data-i18n="portfolio.card2.specs">5 BR · 5,200 sq ft · Courtyard · Sea-Facing Terrace</p>
+          <div class="flex items-center gap-1 text-amber-500 text-sm mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span class="text-[var(--arc-text-secondary)] ml-1">(18)</span></div>
+          <div class="flex items-center justify-between">
+            <span class="text-sm font-semibold gold-text" data-i18n="portfolio.card2.price">$6,700</span>
+            <a href="design-single.html?id=mare" class="text-gold text-sm font-medium hover:underline" data-i18n="portfolio.card2.action">View Details <i class="fas fa-arrow-right ml-1"></i></a>
+          </div>
+        </div>
+        <div class="portfolio-card arc-card p-5" data-style="minimalist" data-size="small" data-rooms="3">
+          <div class="arc-card-image-frame mb-4 h-52"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&h=400&fit=crop" alt="Zen Pavilion" class="w-full h-full object-cover"></div>
+          <span class="arc-badge mb-2 inline-block" data-i18n="portfolio.filterMinimalist">Minimalist</span>
+          <h3 class="text-xl font-semibold mb-1" data-i18n="portfolio.card3.title">Zen Pavilion</h3>
+          <p class="text-sm text-[var(--arc-text-secondary)] mb-2" data-i18n="portfolio.card3.specs">3 BR · 2,900 sq ft · Japanese Garden · Passive Cooling</p>
+          <div class="flex items-center gap-1 text-amber-500 text-sm mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span class="text-[var(--arc-text-secondary)] ml-1">(31)</span></div>
+          <div class="flex items-center justify-between">
+            <span class="text-sm font-semibold gold-text" data-i18n="portfolio.card3.price">$3,200</span>
+            <a href="design-single.html?id=zen" class="text-gold text-sm font-medium hover:underline" data-i18n="portfolio.card3.action">View Details <i class="fas fa-arrow-right ml-1"></i></a>
+          </div>
+        </div>
+        <div class="portfolio-card arc-card p-5" data-style="tropical" data-size="medium" data-rooms="4">
+          <div class="arc-card-image-frame mb-4 h-52"><img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=600&h=400&fit=crop" alt="Bali Residence" class="w-full h-full object-cover"></div>
+          <span class="arc-badge mb-2 inline-block" data-i18n="portfolio.filterTropical">Tropical Modern</span>
+          <h3 class="text-xl font-semibold mb-1" data-i18n="portfolio.card4.title">Bali Residence</h3>
+          <p class="text-sm text-[var(--arc-text-secondary)] mb-2" data-i18n="portfolio.card4.specs">4 BR · 4,100 sq ft · Open-Plan · Lagoon Pool</p>
+          <div class="flex items-center gap-1 text-amber-500 text-sm mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span class="text-[var(--arc-text-secondary)] ml-1">(22)</span></div>
+          <div class="flex items-center justify-between">
+            <span class="text-sm font-semibold gold-text" data-i18n="portfolio.card4.price">$5,400</span>
+            <a href="design-single.html?id=bali" class="text-gold text-sm font-medium hover:underline" data-i18n="portfolio.card4.action">View Details <i class="fas fa-arrow-right ml-1"></i></a>
+          </div>
+        </div>
+        <div class="portfolio-card arc-card p-5" data-style="modern" data-size="estate" data-rooms="5">
+          <div class="arc-card-image-frame mb-4 h-52"><img src="https://images.unsplash.com/photo-1600607687644-c94bfe1a55f7?w=600&h=400&fit=crop" alt="The Glass Wing" class="w-full h-full object-cover"></div>
+          <span class="arc-badge mb-2 inline-block" data-i18n="portfolio.filterModern">Modern Contemporary</span>
+          <h3 class="text-xl font-semibold mb-1" data-i18n="portfolio.card5.title">The Glass Wing</h3>
+          <p class="text-sm text-[var(--arc-text-secondary)] mb-2" data-i18n="portfolio.card5.specs">6 BR · 8,400 sq ft · Glass Curtain Wall · Rooftop Pool</p>
+          <div class="flex items-center gap-1 text-amber-500 text-sm mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span class="text-[var(--arc-text-secondary)] ml-1">(15)</span></div>
+          <div class="flex items-center justify-between">
+            <span class="text-sm font-semibold gold-text" data-i18n="portfolio.card5.price">$12,900</span>
+            <a href="design-single.html?id=glass" class="text-gold text-sm font-medium hover:underline" data-i18n="portfolio.card5.action">View Details <i class="fas fa-arrow-right ml-1"></i></a>
+          </div>
+        </div>
+        <div class="portfolio-card arc-card p-5" data-style="mediterranean" data-size="large" data-rooms="4">
+          <div class="arc-card-image-frame mb-4 h-52"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&h=400&fit=crop" alt="Villa Solano" class="w-full h-full object-cover"></div>
+          <span class="arc-badge mb-2 inline-block" data-i18n="portfolio.filterMediterranean">Mediterranean Revival</span>
+          <h3 class="text-xl font-semibold mb-1" data-i18n="portfolio.card6.title">Villa Solano</h3>
+          <p class="text-sm text-[var(--arc-text-secondary)] mb-2" data-i18n="portfolio.card6.specs">4 BR · 4,600 sq ft · Terraced Gardens · Wine Cellar</p>
+          <div class="flex items-center gap-1 text-amber-500 text-sm mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span class="text-[var(--arc-text-secondary)] ml-1">(27)</span></div>
+          <div class="flex items-center justify-between">
+            <span class="text-sm font-semibold gold-text" data-i18n="portfolio.card6.price">$7,100</span>
+            <a href="design-single.html?id=solano" class="text-gold text-sm font-medium hover:underline" data-i18n="portfolio.card6.action">View Details <i class="fas fa-arrow-right ml-1"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="relative z-10 border-t border-[var(--arc-border)] py-10" style="background: var(--arc-surface);">
+  <div class="arc-container">
+    <div class="grid md:grid-cols-4 gap-8">
+      <div><a href="index.html" class="arc-logo text-xl mb-3 inline-block"><span>Arc</span>Studio</a><p class="text-sm text-[var(--arc-text-secondary)] mt-2" data-i18n="footer.desc">Premium architectural design studio specializing in luxury residential projects worldwide since 2012.</p></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.explore">Explore</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li><a href="portfolio.html" class="hover:text-gold" data-i18n="footer.explorePortfolio">Portfolio</a></li><li><a href="architects.html" class="hover:text-gold" data-i18n="footer.exploreArchitects">Architects</a></li><li><a href="pricing.html" class="hover:text-gold" data-i18n="footer.explorePricing">Pricing</a></li><li><a href="blog.html" class="hover:text-gold" data-i18n="footer.exploreBlog">Blog</a></li></ul></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.support">Support</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li><a href="#" class="hover:text-gold" data-i18n="footer.contactUs">Contact Us</a></li><li><a href="#" class="hover:text-gold" data-i18n="footer.faqs">FAQs</a></li><li><a href="#" class="hover:text-gold" data-i18n="footer.privacy">Privacy Policy</a></li><li><a href="#" class="hover:text-gold" data-i18n="footer.terms">Terms of Service</a></li></ul></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.contact">Contact</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li data-i18n="footer.address"><i class="fas fa-map-marker-alt w-5 gold-text"></i> 42 Design District, Barcelona</li><li data-i18n="footer.phone"><i class="fas fa-phone w-5 gold-text"></i> +34 93 123 4567</li><li data-i18n="footer.email"><i class="fas fa-envelope w-5 gold-text"></i> hello@arcstudio.com</li></ul></div>
+    </div>
+    <div class="border-t border-[var(--arc-border)] mt-10 pt-6 text-center text-sm text-[var(--arc-text-secondary)]" data-i18n="footer.copyright">&copy; 2024 ArcStudio. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>

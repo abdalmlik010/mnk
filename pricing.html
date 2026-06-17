@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing — ArcStudio Blueprint Licenses &amp; Source Files</title>
+<meta name="description" content="ArcStudio pricing: Single Site License from $3,200 or Unlimited AutoCAD DWG Source Packs with full commercial rights.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        gold: { DEFAULT: '#c5a880', light: '#dcc8a8', dark: '#a88b5e' },
+        slate: { 950: '#090d16', 900: '#0f172a', 800: '#1e293b', 700: '#334155' }
+      }
+    }
+  }
+}
+</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+(function(){var t=localStorage.getItem('arcstudio-theme');if(t==='dark'){document.documentElement.classList.add('dark');}var l=localStorage.getItem('arcstudio-lang');if(l==='ar'){document.documentElement.setAttribute('dir','rtl');document.documentElement.setAttribute('lang','ar');}})();
+</script>
+</head>
+<body>
+<div class="arc-bg-lines">
+  <div class="glow-line gl-line-1"></div>
+  <div class="glow-line gl-line-2"></div>
+  <div class="glow-line gl-line-3"></div>
+  <div class="glow-line gl-line-4"></div>
+  <div class="glow-line gl-line-5"></div>
+  <div class="glow-line gl-line-6"></div>
+  <div class="glow-line gl-line-7"></div>
+</div>
+
+<header class="arc-header">
+  <div class="arc-header-inner">
+    <a href="index.html" class="arc-logo"><span>Arc</span>Studio</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <nav class="arc-nav" id="arcNav">
+      <div class="lg:hidden flex items-center justify-center gap-4 px-3 py-3 border-b border-[var(--arc-border)]">
+        <button class="lang-toggle" aria-label="Toggle language" style="position:static;width:auto;height:auto;padding:6px 14px;border-radius:8px;font-size:0.8rem;">AR</button>
+        <span class="text-xs text-[var(--arc-text-secondary)]">|</span>
+        <button class="theme-toggle" aria-label="Toggle theme" style="position:static;width:auto;height:auto;padding:6px 14px;border-radius:8px;"><i class="fas fa-moon"></i></button>
+      </div>
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a>
+      <a href="wizard.html" data-i18n="nav.designRequest">Design Request</a>
+      <a href="architects.html" data-i18n="nav.architects">Architects</a>
+      <a href="pricing.html" data-i18n="nav.pricing">Pricing</a>
+      <a href="dashboard.html" data-i18n="nav.dashboard">Dashboard</a>
+      <a href="blog.html" data-i18n="nav.blog">Blog</a>
+      <div class="lg:hidden flex flex-col gap-2 px-3 pt-3 mt-2 border-t border-[var(--arc-border)]">
+        <a href="login.html" class="btn-ghost text-center w-full" data-i18n="header.signIn">Sign In</a>
+        <a href="register.html" class="btn-primary text-center w-full" data-i18n="header.register">Register</a>
+      </div>
+    </nav>
+    <div class="arc-header-actions hidden lg:flex">
+      <button class="lang-toggle" id="langToggle" aria-label="Toggle language" data-i18n="lang.toggle">AR</button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+      <a href="login.html" class="btn-ghost" data-i18n="header.signIn">Sign In</a>
+      <a href="register.html" class="btn-primary" data-i18n="header.register">Register</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="arc-section relative z-10 pt-20">
+    <div class="arc-container">
+      <div class="mb-3"><button class="back-btn"><i class="fas fa-arrow-left"></i> <span data-i18n="back.btn">Back</span></button></div>
+      <div class="text-center mb-14">
+        <h1 class="section-title" data-i18n="pricing.title">Transparent <span class="gold-text">Pricing</span></h1>
+        <p class="section-subtitle mx-auto" data-i18n="pricing.subtitle">Choose between single-site license for one build or unlock unlimited commercial use with our AutoCAD DWG source pack.</p>
+        <div class="flex items-center justify-center gap-3 mt-6">
+          <span class="text-sm font-medium" data-i18n="pricing.monthly">Monthly</span>
+          <label class="relative inline-flex items-center cursor-pointer"><input type="checkbox" id="pricingToggle" class="sr-only peer"><div class="w-11 h-6 bg-[var(--arc-border)] rounded-full peer peer-checked:bg-gold after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:after:translate-x-full"></div></label>
+          <span class="text-sm font-medium" data-i18n="pricing.annual">Annual <span class="gold-text text-xs" data-i18n="pricing.save">(Save 20%)</span></span>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <div class="arc-card p-6 text-center flex flex-col">
+          <div class="mb-6">
+            <div class="glow-icon-container mx-auto mb-4"><i class="fas fa-home"></i></div>
+            <h3 class="text-xl font-bold mb-1" data-i18n="pricing.single.title">Single Site</h3>
+            <p class="text-sm text-[var(--arc-text-secondary)] mb-4" data-i18n="pricing.single.desc">Perfect for one residential build</p>
+            <div class="pricing-monthly"><span class="text-4xl font-bold gold-text" data-i18n="pricing.single.price">$3,200</span><span class="text-sm text-[var(--arc-text-secondary)]" data-i18n="pricing.single.per"> /project</span></div>
+            <div class="pricing-yearly hidden"><span class="text-4xl font-bold gold-text" data-i18n="pricing.single.priceYearly">$2,560</span><span class="text-sm text-[var(--arc-text-secondary)]" data-i18n="pricing.single.per"> /project</span></div>
+          </div>
+          <ul class="text-sm space-y-3 mb-8 flex-1 text-left px-2">
+            <li><i class="fas fa-check gold-text mr-2"></i><span data-i18n="pricing.single.feature1">Full blueprint set (PDF)</span></li>
+            <li><i class="fas fa-check gold-text mr-2"></i><span data-i18n="pricing.single.feature2">Material specifications</span></li>
+            <li><i class="fas fa-check gold-text mr-2"></i><span data-i18n="pricing.single.feature3">Single construction use</span></li>
+            <li><i class="fas fa-check gold-text mr-2"></i><span data-i18n="pricing.single.feature4">Structural calculations</span></li>
+            <li><i class="fas fa-check gold-text mr-2"></i><span data-i18n="pricing.single.feature5">Email support (48 hr response)</span></li>
+            <li class="text-[var(--arc-text-secondary)]"><i class="fas fa-times mr-2"></i><span data-i18n="pricing.single.no1">AutoCAD DWG source files</span></li>
+            <li class="text-[var(--arc-text-secondary)]"><i class="fas fa-times mr-2"></i><span data-i18n="pricing.single.no2">Multi-project license</span></li>
+          </ul>
+          <a href="portfolio.html" class="btn-primary w-full py-3 text-sm" data-i18n="pricing.single.cta">Browse Plans</a>
+        </div>
+
+        <div class="arc-card p-6 text-center flex flex-col border-2 border-gold relative">
+          <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-gold text-white text-xs font-bold px-4 py-1 rounded-full" data-i18n="pricing.popular">Most Popular</span>
+          <div class="mb-6 mt-2">
+            <div class="glow-icon-container mx-auto mb-4"><i class="fas fa-crown"></i></div>
+            <h3 class="text-xl font-bold mb-1" data-i18n="pricing.unlimited.title">Unlimited DWG</h3>
+            <p class="text-sm text-[var(--arc-text-secondary)] mb-4" data-i18n="pricing.unlimited.desc">Full commercial use &amp; source access</p>
+            <div class="pricing-monthly"><span class="text-4xl font-bold gold-text" data-i18n="pricing.unlimited.price">$8,900</span><span class="text-sm text-[var(--arc-text-secondary)]" data-i18n="pricing.unlimited.per"> /project</span></div>
+            <div class="pricing-yearly hidden"><span class="text-4xl font-bold gold-text" data-i18n="pricing.unlimited.priceYearly">$7,120</span><span class="text-sm text-[var(--arc-text-secondary)]" data-i18n="pricing.unlimited.per"> /project</span></div>
+          </div>
+          <ul class="text-sm space-y-3 mb-8 flex-1 text-left px-2">
+            <li><i class="fas fa-check gold-text mr-2"></i><span data-i18n="pricing.unlimited.feature1">All PDF blueprints &amp; schedules</span></li>
+            <li><i class="fas fa-check gold-text mr-2"></i><span data-i18n="pricing.unlimited.feature2">Editable AutoCAD DWG files</span></li>
+            <li><i class="fas fa-check gold-text mr-2"></i><span data-i18n="pricing.unlimited.feature3">Unlimited construction use</span></li>
+            <li><i class="fas fa-check gold-text mr-2"></i><span data-i18n="pricing.unlimited.feature4">Structural &amp; MEP calculations</span></li>
+            <li><i class="fas fa-check gold-text mr-2"></i><span data-i18n="pricing.unlimited.feature5">Priority support (24 hr response)</span></li>
+            <li><i class="fas fa-check gold-text mr-2"></i><span data-i18n="pricing.unlimited.feature6">3D model (SketchUp / Revit)</span></li>
+            <li><i class="fas fa-check gold-text mr-2"></i><span data-i18n="pricing.unlimited.feature7">Commercial &amp; sublicense rights</span></li>
+          </ul>
+          <a href="portfolio.html" class="btn-primary w-full py-3 text-sm" data-i18n="pricing.unlimited.cta">Get Source Pack</a>
+        </div>
+
+        <div class="arc-card p-6 text-center flex flex-col">
+          <div class="mb-6">
+            <div class="glow-icon-container mx-auto mb-4"><i class="fas fa-drafting-compass"></i></div>
+            <h3 class="text-xl font-bold mb-1" data-i18n="pricing.custom.title">Custom Design</h3>
+            <p class="text-sm text-[var(--arc-text-secondary)] mb-4" data-i18n="pricing.custom.desc">Bespoke architecture from scratch</p>
+            <div class="pricing-monthly"><span class="text-4xl font-bold gold-text" data-i18n="pricing.custom.price">From $18k</span><span class="text-sm text-[var(--arc-text-secondary)]" data-i18n="pricing.custom.per"> /project</span></div>
+            <div class="pricing-yearly hidden"><span class="text-4xl font-bold gold-text" data-i18n="pricing.custom.priceYearly">From $15k</span><span class="text-sm text-[var(--arc-text-secondary)]" data-i18n="pricing.custom.per"> /project</span></div>
+          </div>
+          <ul class="text-sm space-y-3 mb-8 flex-1 text-left px-2">
+            <li><i class="fas fa-check gold-text mr-2"></i><span data-i18n="pricing.custom.feature1">Dedicated lead architect</span></li>
+            <li><i class="fas fa-check gold-text mr-2"></i><span data-i18n="pricing.custom.feature2">Site analysis &amp; feasibility study</span></li>
+            <li><i class="fas fa-check gold-text mr-2"></i><span data-i18n="pricing.custom.feature3">Concept to construction docs</span></li>
+            <li><i class="fas fa-check gold-text mr-2"></i><span data-i18n="pricing.custom.feature4">Full DWG + BIM delivery</span></li>
+            <li><i class="fas fa-check gold-text mr-2"></i><span data-i18n="pricing.custom.feature5">Unlimited revisions (design phase)</span></li>
+            <li><i class="fas fa-check gold-text mr-2"></i><span data-i18n="pricing.custom.feature6">On-site consultation (2 visits)</span></li>
+            <li><i class="fas fa-check gold-text mr-2"></i><span data-i18n="pricing.custom.feature7">Permit application assistance</span></li>
+          </ul>
+          <a href="wizard.html" class="btn-primary w-full py-3 text-sm" data-i18n="pricing.custom.cta">Request Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="relative z-10 border-t border-[var(--arc-border)] py-10" style="background: var(--arc-surface);">
+  <div class="arc-container">
+    <div class="grid md:grid-cols-4 gap-8">
+      <div><a href="index.html" class="arc-logo text-xl mb-3 inline-block"><span>Arc</span>Studio</a><p class="text-sm text-[var(--arc-text-secondary)] mt-2" data-i18n="footer.description">Premium architectural design studio specializing in luxury residential projects worldwide since 2012.</p></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.explore">Explore</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li><a href="portfolio.html" class="hover:text-gold" data-i18n="footer.portfolio">Portfolio</a></li><li><a href="architects.html" class="hover:text-gold" data-i18n="footer.architects">Architects</a></li><li><a href="pricing.html" class="hover:text-gold" data-i18n="footer.pricing">Pricing</a></li><li><a href="blog.html" class="hover:text-gold" data-i18n="footer.blog">Blog</a></li></ul></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.support">Support</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li><a href="#" class="hover:text-gold" data-i18n="footer.contactUs">Contact Us</a></li><li><a href="#" class="hover:text-gold" data-i18n="footer.faqs">FAQs</a></li><li><a href="#" class="hover:text-gold" data-i18n="footer.privacyPolicy">Privacy Policy</a></li><li><a href="#" class="hover:text-gold" data-i18n="footer.termsOfService">Terms of Service</a></li></ul></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.contact">Contact</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li><i class="fas fa-map-marker-alt w-5 gold-text"></i> <span data-i18n="footer.address">42 Design District, Barcelona</span></li><li><i class="fas fa-phone w-5 gold-text"></i> <span data-i18n="footer.phone">+34 93 123 4567</span></li><li><i class="fas fa-envelope w-5 gold-text"></i> <span data-i18n="footer.email">hello@arcstudio.com</span></li></ul></div>
+    </div>
+    <div class="border-t border-[var(--arc-border)] mt-10 pt-6 text-center text-sm text-[var(--arc-text-secondary)]" data-i18n="footer.copyright">&copy; 2024 ArcStudio. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>

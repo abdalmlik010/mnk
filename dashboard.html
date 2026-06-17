@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard — ArcStudio Client Vault</title>
+<meta name="description" content="Your ArcStudio client dashboard: manage purchased blueprints, invoices, project statuses, and download digital assets.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        gold: { DEFAULT: '#c5a880', light: '#dcc8a8', dark: '#a88b5e' },
+        slate: { 950: '#090d16', 900: '#0f172a', 800: '#1e293b', 700: '#334155' }
+      }
+    }
+  }
+}
+</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+(function(){var t=localStorage.getItem('arcstudio-theme');if(t==='dark'){document.documentElement.classList.add('dark');}var l=localStorage.getItem('arcstudio-lang');if(l==='ar'){document.documentElement.setAttribute('dir','rtl');document.documentElement.setAttribute('lang','ar');}})();
+</script>
+</head>
+<body>
+<div class="arc-bg-lines">
+  <div class="glow-line gl-line-1"></div>
+  <div class="glow-line gl-line-2"></div>
+  <div class="glow-line gl-line-3"></div>
+  <div class="glow-line gl-line-4"></div>
+  <div class="glow-line gl-line-5"></div>
+  <div class="glow-line gl-line-6"></div>
+  <div class="glow-line gl-line-7"></div>
+</div>
+
+<header class="arc-header">
+  <div class="arc-header-inner">
+    <a href="index.html" class="arc-logo"><span>Arc</span>Studio</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <nav class="arc-nav" id="arcNav">
+      <div class="lg:hidden flex items-center justify-center gap-4 px-3 py-3 border-b border-[var(--arc-border)]">
+        <button class="lang-toggle" aria-label="Toggle language" style="position:static;width:auto;height:auto;padding:6px 14px;border-radius:8px;font-size:0.8rem;">AR</button>
+        <span class="text-xs text-[var(--arc-text-secondary)]">|</span>
+        <button class="theme-toggle" aria-label="Toggle theme" style="position:static;width:auto;height:auto;padding:6px 14px;border-radius:8px;"><i class="fas fa-moon"></i></button>
+      </div>
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a>
+      <a href="wizard.html" data-i18n="nav.designRequest">Design Request</a>
+      <a href="architects.html" data-i18n="nav.architects">Architects</a>
+      <a href="pricing.html" data-i18n="nav.pricing">Pricing</a>
+      <a href="dashboard.html" data-i18n="nav.dashboard">Dashboard</a>
+      <a href="blog.html" data-i18n="nav.blog">Blog</a>
+      <div class="lg:hidden flex flex-col gap-2 px-3 pt-3 mt-2 border-t border-[var(--arc-border)]">
+        <a href="login.html" class="btn-ghost text-center w-full" data-i18n="header.signIn">Sign In</a>
+        <a href="register.html" class="btn-primary text-center w-full" data-i18n="header.register">Register</a>
+      </div>
+    </nav>
+    <div class="arc-header-actions hidden lg:flex">
+      <button class="lang-toggle" id="langToggle" aria-label="Toggle language">AR</button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+      <a href="login.html" class="btn-ghost" data-i18n="header.signIn">Sign In</a>
+      <a href="register.html" class="btn-primary" data-i18n="header.register">Register</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="arc-section relative z-10 pt-20">
+    <div class="arc-container">
+      <div class="mb-3"><button class="back-btn"><i class="fas fa-arrow-left"></i> <span data-i18n="back.btn">Back</span></button></div>
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-10">
+        <div>
+          <h1 class="section-title" data-i18n="dashboard.title">Client <span class="gold-text">Dashboard</span></h1>
+          <p class="section-subtitle" data-i18n="dashboard.subtitle">Welcome back, James. Manage your purchased blueprints, invoices, and ongoing custom design projects.</p>
+        </div>
+        <a href="portfolio.html" class="btn-primary px-6 py-2.5 text-sm whitespace-nowrap"><i class="fas fa-store mr-2"></i> <span data-i18n="dashboard.browseStore">Browse Store</span></a>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-10">
+        <div class="arc-card p-4 text-center"><span class="block text-2xl font-bold gold-text">6</span><span class="block text-xs text-[var(--arc-text-secondary)]" data-i18n="dashboard.stat1">Purchased Plans</span></div>
+        <div class="arc-card p-4 text-center"><span class="block text-2xl font-bold gold-text">2</span><span class="block text-xs text-[var(--arc-text-secondary)]" data-i18n="dashboard.stat2">Active Projects</span></div>
+        <div class="arc-card p-4 text-center"><span class="block text-2xl font-bold gold-text">3</span><span class="block text-xs text-[var(--arc-text-secondary)]" data-i18n="dashboard.stat3">Pending Invoices</span></div>
+        <div class="arc-card p-4 text-center"><span class="block text-2xl font-bold gold-text">4.9k</span><span class="block text-xs text-[var(--arc-text-secondary)]" data-i18n="dashboard.stat4">Total Downloads</span></div>
+      </div>
+
+      <div class="arc-card p-6 mb-8">
+        <div class="flex items-center justify-between mb-6">
+          <h2 class="text-xl font-bold" data-i18n="dashboard.blueprints">My Blueprints <span class="arc-badge ml-2">6 items</span></h2>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm">
+            <thead><tr class="border-b border-[var(--arc-border)] text-left"><th class="pb-3 font-medium" data-i18n="dashboard.table.design">Design</th><th class="pb-3 font-medium" data-i18n="dashboard.table.license">License</th><th class="pb-3 font-medium" data-i18n="dashboard.table.purchased">Purchased</th><th class="pb-3 font-medium" data-i18n="dashboard.table.status">Status</th><th class="pb-3 font-medium" data-i18n="dashboard.table.action">Action</th></tr></thead>
+            <tbody>
+              <tr class="border-b border-[var(--arc-border)]"><td class="py-3"><span class="font-medium" data-i18n="dashboard.table.villaAzure">Villa Azure</span></td><td class="py-3 text-[var(--arc-text-secondary)]" data-i18n="dashboard.table.singleSite">Single Site</td><td class="py-3 text-[var(--arc-text-secondary)]">Mar 12, 2024</td><td class="py-3"><span class="arc-badge bg-green-500/10 text-green-500 border-green-500/20" data-i18n="dashboard.table.active">Active</span></td><td class="py-3"><a href="#" class="download-trigger gold-text hover:underline text-xs"><i class="fas fa-download mr-1"></i> <span data-i18n="dashboard.table.download">Download ZIP</span></a></td></tr>
+              <tr class="border-b border-[var(--arc-border)]"><td class="py-3"><span class="font-medium" data-i18n="dashboard.table.casaMare">Casa Mare</span></td><td class="py-3 text-[var(--arc-text-secondary)]" data-i18n="dashboard.table.unlimitedDwg">Unlimited DWG</td><td class="py-3 text-[var(--arc-text-secondary)]">Feb 28, 2024</td><td class="py-3"><span class="arc-badge bg-green-500/10 text-green-500 border-green-500/20" data-i18n="dashboard.table.active">Active</span></td><td class="py-3"><a href="#" class="download-trigger gold-text hover:underline text-xs"><i class="fas fa-download mr-1"></i> <span data-i18n="dashboard.table.download">Download ZIP</span></a></td></tr>
+              <tr class="border-b border-[var(--arc-border)]"><td class="py-3"><span class="font-medium" data-i18n="dashboard.table.zenPavilion">Zen Pavilion</span></td><td class="py-3 text-[var(--arc-text-secondary)]" data-i18n="dashboard.table.singleSite">Single Site</td><td class="py-3 text-[var(--arc-text-secondary)]">Jan 15, 2024</td><td class="py-3"><span class="arc-badge bg-green-500/10 text-green-500 border-green-500/20" data-i18n="dashboard.table.active">Active</span></td><td class="py-3"><a href="#" class="download-trigger gold-text hover:underline text-xs"><i class="fas fa-download mr-1"></i> <span data-i18n="dashboard.table.download">Download ZIP</span></a></td></tr>
+              <tr><td class="py-3"><span class="font-medium" data-i18n="dashboard.table.hillsideRetreat">Custom — Hillside Retreat</span></td><td class="py-3 text-[var(--arc-text-secondary)]" data-i18n="dashboard.table.customDesign">Custom Design</td><td class="py-3 text-[var(--arc-text-secondary)]">—</td><td class="py-3"><span class="arc-badge bg-amber-500/10 text-amber-500 border-amber-500/20" data-i18n="dashboard.table.inProgress">In Progress</span></td><td class="py-3"><span class="text-xs text-[var(--arc-text-secondary)]">Est. Jul 2024</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="arc-card p-6">
+          <h3 class="font-bold mb-4" data-i18n="dashboard.invoices">Recent Invoices</h3>
+          <div class="space-y-3 text-sm">
+            <div class="flex justify-between items-center py-2 border-b border-[var(--arc-border)]"><span data-i18n="dashboard.invoice1">Villa Azure — Single Site</span><span class="font-medium gold-text">$4,900</span></div>
+            <div class="flex justify-between items-center py-2 border-b border-[var(--arc-border)]"><span data-i18n="dashboard.invoice2">Casa Mare — Unlimited DWG</span><span class="font-medium gold-text">$8,900</span></div>
+            <div class="flex justify-between items-center py-2"><span data-i18n="dashboard.invoice3">Zen Pavilion — Single Site</span><span class="font-medium gold-text">$3,200</span></div>
+          </div>
+        </div>
+        <div class="arc-card p-6">
+          <h3 class="font-bold mb-4" data-i18n="dashboard.projectStatus">Project Status</h3>
+          <div class="space-y-4">
+            <div><div class="flex justify-between text-sm mb-1"><span data-i18n="dashboard.project1">Hillside Retreat</span><span class="gold-text font-medium">65%</span></div><div class="w-full h-2 bg-[var(--arc-border)] rounded-full"><div class="h-full bg-gold rounded-full" style="width:65%"></div></div></div>
+            <div><div class="flex justify-between text-sm mb-1"><span data-i18n="dashboard.project2">Beachfront Cabo</span><span class="gold-text font-medium">30%</span></div><div class="w-full h-2 bg-[var(--arc-border)] rounded-full"><div class="h-full bg-gold rounded-full" style="width:30%"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="download-popup" id="downloadPopup">
+  <div class="download-popup-inner">
+    <div class="glow-icon-container mx-auto mb-5"><i class="fas fa-file-archive"></i></div>
+    <h3 class="text-xl font-bold mb-2" data-i18n="dashboard.popup.title">Your download is ready</h3>
+    <p class="text-sm text-[var(--arc-text-secondary)] mb-6" data-i18n="dashboard.popup.desc">The ZIP archive contains all blueprint PDFs, material schedules, and structural calculations for this project.</p>
+    <a href="#" class="btn-primary w-full py-3 mb-3 inline-block text-center"><i class="fas fa-download mr-2"></i> <span data-i18n="dashboard.popup.download">Download Now (24 MB)</span></a>
+    <button class="popup-close btn-ghost w-full py-2.5 text-sm" data-i18n="dashboard.popup.close">Close</button>
+  </div>
+</div>
+
+<footer class="relative z-10 border-t border-[var(--arc-border)] py-10" style="background: var(--arc-surface);">
+  <div class="arc-container">
+    <div class="grid md:grid-cols-4 gap-8">
+      <div><a href="index.html" class="arc-logo text-xl mb-3 inline-block"><span>Arc</span>Studio</a><p class="text-sm text-[var(--arc-text-secondary)] mt-2" data-i18n="footer.desc">Premium architectural design studio specializing in luxury residential projects worldwide since 2012.</p></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.explore">Explore</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li><a href="portfolio.html" class="hover:text-gold" data-i18n="footer.explorePortfolio">Portfolio</a></li><li><a href="architects.html" class="hover:text-gold" data-i18n="footer.exploreArchitects">Architects</a></li><li><a href="pricing.html" class="hover:text-gold" data-i18n="footer.explorePricing">Pricing</a></li><li><a href="blog.html" class="hover:text-gold" data-i18n="footer.exploreBlog">Blog</a></li></ul></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.support">Support</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li><a href="#" class="hover:text-gold" data-i18n="footer.contactUs">Contact Us</a></li><li><a href="#" class="hover:text-gold" data-i18n="footer.faqs">FAQs</a></li><li><a href="#" class="hover:text-gold" data-i18n="footer.privacy">Privacy Policy</a></li><li><a href="#" class="hover:text-gold" data-i18n="footer.terms">Terms of Service</a></li></ul></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.contact">Contact</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li><i class="fas fa-map-marker-alt w-5 gold-text"></i> <span data-i18n="footer.address">42 Design District, Barcelona</span></li><li><i class="fas fa-phone w-5 gold-text"></i> <span data-i18n="footer.phone">+34 93 123 4567</span></li><li><i class="fas fa-envelope w-5 gold-text"></i> <span data-i18n="footer.email">hello@arcstudio.com</span></li></ul></div>
+    </div>
+    <div class="border-t border-[var(--arc-border)] mt-10 pt-6 text-center text-sm text-[var(--arc-text-secondary)]" data-i18n="footer.copyright">&copy; 2024 ArcStudio. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>

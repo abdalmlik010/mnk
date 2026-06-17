@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Architect Profile — Leandro Costa | ArcStudio</title>
+<meta name="description" content="Leandro Costa — Principal Architect at ArcStudio. 22 years of experience, 187 luxury projects, 14 international design awards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+(function(){var t=localStorage.getItem('arcstudio-theme');if(t==='dark'){document.documentElement.classList.add('dark');}var l=localStorage.getItem('arcstudio-lang');if(l==='ar'){document.documentElement.setAttribute('dir','rtl');document.documentElement.setAttribute('lang','ar');}})();
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        gold: { DEFAULT: '#c5a880', light: '#dcc8a8', dark: '#a88b5e' },
+        slate: { 950: '#090d16', 900: '#0f172a', 800: '#1e293b', 700: '#334155' }
+      }
+    }
+  }
+}
+</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="arc-bg-lines">
+  <div class="glow-line gl-line-1"></div>
+  <div class="glow-line gl-line-2"></div>
+  <div class="glow-line gl-line-3"></div>
+  <div class="glow-line gl-line-4"></div>
+  <div class="glow-line gl-line-5"></div>
+  <div class="glow-line gl-line-6"></div>
+  <div class="glow-line gl-line-7"></div>
+</div>
+
+<header class="arc-header">
+  <div class="arc-header-inner">
+    <a href="index.html" class="arc-logo"><span>Arc</span>Studio</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <nav class="arc-nav" id="arcNav">
+      <div class="lg:hidden flex items-center justify-center gap-4 px-3 py-3 border-b border-[var(--arc-border)]">
+        <button class="lang-toggle" aria-label="Toggle language" style="position:static;width:auto;height:auto;padding:6px 14px;border-radius:8px;font-size:0.8rem;">AR</button>
+        <span class="text-xs text-[var(--arc-text-secondary)]">|</span>
+        <button class="theme-toggle" aria-label="Toggle theme" style="position:static;width:auto;height:auto;padding:6px 14px;border-radius:8px;"><i class="fas fa-moon"></i></button>
+      </div>
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a>
+      <a href="wizard.html" data-i18n="nav.designRequest">Design Request</a>
+      <a href="architects.html" data-i18n="nav.architects">Architects</a>
+      <a href="pricing.html" data-i18n="nav.pricing">Pricing</a>
+      <a href="dashboard.html" data-i18n="nav.dashboard">Dashboard</a>
+      <a href="blog.html" data-i18n="nav.blog">Blog</a>
+      <div class="lg:hidden flex flex-col gap-2 px-3 pt-3 mt-2 border-t border-[var(--arc-border)]">
+        <a href="login.html" class="btn-ghost text-center w-full" data-i18n="header.signIn">Sign In</a>
+        <a href="register.html" class="btn-primary text-center w-full" data-i18n="header.register">Register</a>
+      </div>
+    </nav>
+    <div class="arc-header-actions hidden lg:flex">
+      <button class="lang-toggle" id="langToggle" aria-label="Toggle language" data-i18n="header.langToggle">AR</button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+      <a href="login.html" class="btn-ghost" data-i18n="header.signIn">Sign In</a>
+      <a href="register.html" class="btn-primary" data-i18n="header.register">Register</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="arc-section relative z-10 pt-20">
+    <div class="arc-container">
+      <div class="mb-4">
+        <button class="back-btn" data-i18n="back.toArchitects"><i class="fas fa-arrow-left"></i> Back to Architects</button>
+      </div>
+      <div class="grid lg:grid-cols-3 gap-10">
+        <div class="lg:col-span-1">
+          <div class="arc-card p-6 text-center sticky top-28">
+            <div class="w-32 h-32 rounded-full mx-auto mb-5 overflow-hidden border-2 border-gold"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=250&h=250&fit=crop" alt="Leandro Costa" class="w-full h-full object-cover"></div>
+            <h2 class="text-2xl font-bold mb-1" data-i18n="profile.title">Leandro Costa</h2>
+            <p class="gold-text font-medium mb-2" data-i18n="profile.role">Principal Architect</p>
+            <div class="flex items-center justify-center gap-1 text-amber-500 text-sm mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span class="text-[var(--arc-text-secondary)] ml-1">4.98</span></div>
+            <div class="grid grid-cols-3 gap-3 text-center mb-5 text-sm">
+              <div class="bg-[var(--arc-bg)] rounded-lg p-3"><span class="block font-bold text-xl gold-text">22</span><span class="text-[var(--arc-text-secondary)] text-xs" data-i18n="profile.years">Years</span></div>
+              <div class="bg-[var(--arc-bg)] rounded-lg p-3"><span class="block font-bold text-xl gold-text">187</span><span class="text-[var(--arc-text-secondary)] text-xs" data-i18n="profile.projects">Projects</span></div>
+              <div class="bg-[var(--arc-bg)] rounded-lg p-3"><span class="block font-bold text-xl gold-text">14</span><span class="text-[var(--arc-text-secondary)] text-xs" data-i18n="profile.awards">Awards</span></div>
+            </div>
+            <button class="btn-primary w-full py-3 mb-3" data-i18n="profile.book"><i class="fas fa-calendar-check mr-2"></i>Book a Consultation</button>
+            <button class="btn-ghost w-full py-3" data-i18n="profile.message"><i class="fas fa-envelope mr-2"></i>Send Message</button>
+            <div class="mt-5 flex justify-center gap-3 text-lg"><a href="#" class="text-[var(--arc-text-secondary)] hover:text-gold"><i class="fab fa-linkedin"></i></a><a href="#" class="text-[var(--arc-text-secondary)] hover:text-gold"><i class="fab fa-instagram"></i></a><a href="#" class="text-[var(--arc-text-secondary)] hover:text-gold"><i class="fab fa-behance"></i></a></div>
+          </div>
+        </div>
+        <div class="lg:col-span-2">
+          <div class="arc-card p-6 mb-8">
+            <h3 class="text-xl font-bold mb-4" data-i18n="profile.bioTitle">Biography</h3>
+            <p class="text-sm text-[var(--arc-text-secondary)] leading-relaxed mb-4" data-i18n="profile.bio1">Leandro Costa is a Barcelona-based architect with 22 years of experience designing luxury residential projects across Europe, the Middle East, and Latin America. Before co-founding ArcStudio in 2012, he spent eight years as an associate at Foster + Partners in London, where he contributed to several high-profile private residences and cultural buildings.</p>
+            <p class="text-sm text-[var(--arc-text-secondary)] leading-relaxed" data-i18n="profile.bio2">His work is characterized by a deep sensitivity to site topography, the use of natural stone and timber, and a rigorous approach to passive environmental control. Leandro has been featured in Architectural Digest, Wallpaper*, and Domus. He holds a Master of Architecture from the &Eacute;cole Polytechnique F&eacute;d&eacute;rale de Lausanne (EPFL) and is a registered architect with RIBA (UK), AIA (US), and COAC (Spain).</p>
+          </div>
+          <div class="arc-card p-6 mb-8">
+            <h3 class="text-xl font-bold mb-4" data-i18n="profile.featured">Featured Designs</h3>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="arc-card-image-frame h-40"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&h=250&fit=crop" alt="Villa Azure" class="w-full h-full object-cover"></div>
+              <div class="arc-card-image-frame h-40"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400&h=250&fit=crop" alt="Casa Mare" class="w-full h-full object-cover"></div>
+              <div class="arc-card-image-frame h-40"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=400&h=250&fit=crop" alt="Zen Pavilion" class="w-full h-full object-cover"></div>
+              <div class="arc-card-image-frame h-40"><img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=400&h=250&fit=crop" alt="Bali Residence" class="w-full h-full object-cover"></div>
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div class="arc-card p-6">
+              <div class="glow-icon-container mb-4"><i class="fas fa-trophy"></i></div>
+              <h4 class="font-semibold mb-2" data-i18n="profile.awardsTitle">Awards &amp; Recognition</h4>
+              <ul class="text-sm text-[var(--arc-text-secondary)] space-y-1.5">
+                <li data-i18n="profile.awards1">&bull; 2023 ArchDaily Building of the Year</li>
+                <li data-i18n="profile.awards2">&bull; 2022 RIBA International Award</li>
+                <li data-i18n="profile.awards3">&bull; 2021 Dezeen Awards — House Interior</li>
+                <li data-i18n="profile.awards4">&bull; 2020 AR Emerging Architecture Award</li>
+              </ul>
+            </div>
+            <div class="arc-card p-6">
+              <div class="glow-icon-container mb-4"><i class="fas fa-globe"></i></div>
+              <h4 class="font-semibold mb-2" data-i18n="profile.regionsTitle">Regions Active</h4>
+              <ul class="text-sm text-[var(--arc-text-secondary)] space-y-1.5">
+                <li data-i18n="profile.regions1">&bull; Southern Europe (Spain, Italy, Greece)</li>
+                <li data-i18n="profile.regions2">&bull; Middle East (UAE, Oman)</li>
+                <li data-i18n="profile.regions3">&bull; Latin America (Mexico, Brazil)</li>
+                <li data-i18n="profile.regions4">&bull; Southeast Asia (Thailand, Indonesia)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="relative z-10 border-t border-[var(--arc-border)] py-10" style="background: var(--arc-surface);">
+  <div class="arc-container">
+    <div class="grid md:grid-cols-4 gap-8">
+      <div>
+        <a href="index.html" class="arc-logo text-xl mb-3 inline-block"><span>Arc</span>Studio</a>
+        <p class="text-sm text-[var(--arc-text-secondary)] mt-2" data-i18n="footer.description">Premium architectural design studio specializing in luxury residential projects worldwide since 2012.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-3" data-i18n="footer.explore">Explore</h4>
+        <ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]">
+          <li><a href="portfolio.html" class="hover:text-gold" data-i18n="footer.portfolio">Portfolio</a></li>
+          <li><a href="architects.html" class="hover:text-gold" data-i18n="footer.architects">Architects</a></li>
+          <li><a href="pricing.html" class="hover:text-gold" data-i18n="footer.pricing">Pricing</a></li>
+          <li><a href="blog.html" class="hover:text-gold" data-i18n="footer.blog">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-3" data-i18n="footer.support">Support</h4>
+        <ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]">
+          <li><a href="#" class="hover:text-gold" data-i18n="footer.contactUs">Contact Us</a></li>
+          <li><a href="#" class="hover:text-gold" data-i18n="footer.faqs">FAQs</a></li>
+          <li><a href="#" class="hover:text-gold" data-i18n="footer.privacy">Privacy Policy</a></li>
+          <li><a href="#" class="hover:text-gold" data-i18n="footer.terms">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-3" data-i18n="footer.contact">Contact</h4>
+        <ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]">
+          <li><i class="fas fa-map-marker-alt w-5 gold-text"></i> 42 Design District, Barcelona</li>
+          <li><i class="fas fa-phone w-5 gold-text"></i> +34 93 123 4567</li>
+          <li><i class="fas fa-envelope w-5 gold-text"></i> hello@arcstudio.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-[var(--arc-border)] mt-10 pt-6 text-center text-sm text-[var(--arc-text-secondary)]" data-i18n="footer.copyright">&copy; 2024 ArcStudio. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>

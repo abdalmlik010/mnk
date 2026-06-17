@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design Details — ArcStudio Luxury Villa Blueprints</title>
+<meta name="description" content="Full architectural showcase for Villa Azure: technical specs, floor plans, material schedules, and 3D renderings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        gold: { DEFAULT: '#c5a880', light: '#dcc8a8', dark: '#a88b5e' },
+        slate: { 950: '#090d16', 900: '#0f172a', 800: '#1e293b', 700: '#334155' }
+      }
+    }
+  }
+}
+</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+(function(){var t=localStorage.getItem('arcstudio-theme');if(t==='dark'){document.documentElement.classList.add('dark');}var l=localStorage.getItem('arcstudio-lang');if(l==='ar'){document.documentElement.setAttribute('dir','rtl');document.documentElement.setAttribute('lang','ar');}})();
+</script>
+</head>
+<body>
+<div class="arc-bg-lines">
+  <div class="glow-line gl-line-1"></div>
+  <div class="glow-line gl-line-2"></div>
+  <div class="glow-line gl-line-3"></div>
+  <div class="glow-line gl-line-4"></div>
+  <div class="glow-line gl-line-5"></div>
+  <div class="glow-line gl-line-6"></div>
+  <div class="glow-line gl-line-7"></div>
+</div>
+
+<header class="arc-header">
+  <div class="arc-header-inner">
+    <a href="index.html" class="arc-logo"><span>Arc</span>Studio</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <nav class="arc-nav" id="arcNav">
+      <div class="lg:hidden flex items-center justify-center gap-4 px-3 py-3 border-b border-[var(--arc-border)]">
+        <button class="lang-toggle" aria-label="Toggle language" style="position:static;width:auto;height:auto;padding:6px 14px;border-radius:8px;font-size:0.8rem;">AR</button>
+        <span class="text-xs text-[var(--arc-text-secondary)]">|</span>
+        <button class="theme-toggle" aria-label="Toggle theme" style="position:static;width:auto;height:auto;padding:6px 14px;border-radius:8px;"><i class="fas fa-moon"></i></button>
+      </div>
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a>
+      <a href="wizard.html" data-i18n="nav.designRequest">Design Request</a>
+      <a href="architects.html" data-i18n="nav.architects">Architects</a>
+      <a href="pricing.html" data-i18n="nav.pricing">Pricing</a>
+      <a href="dashboard.html" data-i18n="nav.dashboard">Dashboard</a>
+      <a href="blog.html" data-i18n="nav.blog">Blog</a>
+      <div class="lg:hidden flex flex-col gap-2 px-3 pt-3 mt-2 border-t border-[var(--arc-border)]">
+        <a href="login.html" class="btn-ghost text-center w-full" data-i18n="header.signIn">Sign In</a>
+        <a href="register.html" class="btn-primary text-center w-full" data-i18n="header.register">Register</a>
+      </div>
+    </nav>
+    <div class="arc-header-actions hidden lg:flex">
+      <button class="lang-toggle" id="langToggle" aria-label="Toggle language">AR</button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+      <a href="login.html" class="btn-ghost" data-i18n="header.signIn">Sign In</a>
+      <a href="register.html" class="btn-primary" data-i18n="header.register">Register</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="arc-section relative z-10 pt-20">
+    <div class="arc-container">
+      <div class="mb-4"><button class="back-btn"><i class="fas fa-arrow-left"></i> <span data-i18n="design.back">Back to Portfolio</span></button></div>
+      <div class="grid lg:grid-cols-5 gap-10">
+        <div class="lg:col-span-3">
+          <div class="arc-card-image-frame mb-6 h-[340px] md:h-[420px]"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&h=550&fit=crop" alt="Villa Azure Main View" class="w-full h-full object-cover"></div>
+          <div class="grid grid-cols-3 gap-3 mb-8">
+            <div class="arc-card-image-frame h-24"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=300&h=150&fit=crop" alt="Villa Azure angle" class="w-full h-full object-cover"></div>
+            <div class="arc-card-image-frame h-24"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=300&h=150&fit=crop" alt="Villa Azure interior" class="w-full h-full object-cover"></div>
+            <div class="arc-card-image-frame h-24"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=300&h=150&fit=crop" alt="Villa Azure night" class="w-full h-full object-cover"></div>
+          </div>
+          <div class="flex gap-2 mb-8">
+            <button class="design-tab active btn-primary text-sm px-5 py-2" data-tab="specs" data-i18n="design.specsTab">Technical Specs</button>
+            <button class="design-tab btn-ghost text-sm px-5 py-2" data-tab="floorplan" data-i18n="design.floorplanTab">Floor Plan</button>
+            <button class="design-tab btn-ghost text-sm px-5 py-2" data-tab="materials" data-i18n="design.materialsTab">Material Schedule</button>
+          </div>
+          <div id="specs" class="design-panel arc-card p-6">
+            <h3 class="text-xl font-semibold mb-4" data-i18n="design.specsTitle">Structural Specifications</h3>
+            <div class="grid grid-cols-2 gap-4 text-sm">
+              <div><span class="text-[var(--arc-text-secondary)]" data-i18n="design.specs.area">Total Area</span><p class="font-medium" data-i18n="design.specs.areaVal">3,850 sq ft (357 m&sup2;)</p></div>
+              <div><span class="text-[var(--arc-text-secondary)]" data-i18n="design.specs.lot">Lot Coverage</span><p class="font-medium" data-i18n="design.specs.lotVal">42%</p></div>
+              <div><span class="text-[var(--arc-text-secondary)]" data-i18n="design.specs.bedrooms">Bedrooms</span><p class="font-medium" data-i18n="design.specs.bedroomsVal">4 (each with ensuite)</p></div>
+              <div><span class="text-[var(--arc-text-secondary)]" data-i18n="design.specs.bathrooms">Bathrooms</span><p class="font-medium" data-i18n="design.specs.bathroomsVal">5 + powder room</p></div>
+              <div><span class="text-[var(--arc-text-secondary)]" data-i18n="design.specs.foundation">Foundation</span><p class="font-medium" data-i18n="design.specs.foundationVal">Reinforced concrete raft slab</p></div>
+              <div><span class="text-[var(--arc-text-secondary)]" data-i18n="design.specs.roofing">Roofing</span><p class="font-medium" data-i18n="design.specs.roofingVal">Green roof system (extensive)</p></div>
+              <div><span class="text-[var(--arc-text-secondary)]" data-i18n="design.specs.glazing">Glazing</span><p class="font-medium" data-i18n="design.specs.glazingVal">Triple-glazed low-E aluminum frames</p></div>
+              <div><span class="text-[var(--arc-text-secondary)]" data-i18n="design.specs.hvac">HVAC</span><p class="font-medium" data-i18n="design.specs.hvacVal">VRV multi-zone heat pump</p></div>
+              <div><span class="text-[var(--arc-text-secondary)]" data-i18n="design.specs.energy">Energy Rating</span><p class="font-medium" data-i18n="design.specs.energyVal">A+ (18 kWh/m&sup2;/yr)</p></div>
+              <div><span class="text-[var(--arc-text-secondary)]" data-i18n="design.specs.engineer">Structural Engineer</span><p class="font-medium" data-i18n="design.specs.engineerVal">AKT II</p></div>
+            </div>
+          </div>
+          <div id="floorplan" class="design-panel hidden arc-card p-6">
+            <h3 class="text-xl font-semibold mb-4" data-i18n="design.floorplanTitle">Floor Plan Overview</h3>
+            <div class="arc-card-image-frame mb-4 h-72 flex items-center justify-center" style="background: var(--arc-surface);"><span class="text-[var(--arc-text-secondary)]"><i class="fas fa-draw-polygon fa-4x mb-4 block text-center gold-text"></i> <span data-i18n="design.floorplanDesc">Ground Floor: 2,150 sq ft — Living, Kitchen, Study, Guest BR<br>Upper Floor: 1,700 sq ft — Master Suite, 2 BR, Family Lounge</span></span></div>
+            <div class="grid grid-cols-2 gap-4 text-sm">
+              <div><span class="text-[var(--arc-text-secondary)]" data-i18n="design.floorplan.ground">Ground Floor</span><p class="font-medium" data-i18n="design.floorplan.groundVal">2,150 sq ft</p></div>
+              <div><span class="text-[var(--arc-text-secondary)]" data-i18n="design.floorplan.upper">Upper Floor</span><p class="font-medium" data-i18n="design.floorplan.upperVal">1,700 sq ft</p></div>
+              <div><span class="text-[var(--arc-text-secondary)]" data-i18n="design.floorplan.garage">Garage</span><p class="font-medium" data-i18n="design.floorplan.garageVal">3-car (620 sq ft)</p></div>
+              <div><span class="text-[var(--arc-text-secondary)]" data-i18n="design.floorplan.terraces">Terraces</span><p class="font-medium" data-i18n="design.floorplan.terracesVal">480 sq ft total</p></div>
+            </div>
+          </div>
+          <div id="materials" class="design-panel hidden arc-card p-6">
+            <h3 class="text-xl font-semibold mb-4" data-i18n="design.materialsTitle">Material Schedule</h3>
+            <table class="w-full text-sm">
+              <thead><tr class="border-b border-[var(--arc-border)]"><th class="text-left py-2 font-medium" data-i18n="design.materials.element">Element</th><th class="text-left py-2 font-medium" data-i18n="design.materials.spec">Specification</th><th class="text-left py-2 font-medium" data-i18n="design.materials.supplier">Supplier</th></tr></thead>
+              <tbody>
+                <tr class="border-b border-[var(--arc-border)]"><td class="py-2" data-i18n="design.materials.flooring">Flooring</td><td data-i18n="design.materials.flooringSpec">Wide-plank European oak (brushed)</td><td data-i18n="design.materials.flooringSupp">Dinesen</td></tr>
+                <tr class="border-b border-[var(--arc-border)]"><td class="py-2" data-i18n="design.materials.countertops">Countertops</td><td data-i18n="design.materials.countertopsSpec">Calacatta Borghini marble</td><td data-i18n="design.materials.countertopsSupp">Antolini</td></tr>
+                <tr class="border-b border-[var(--arc-border)]"><td class="py-2" data-i18n="design.materials.windows">Windows</td><td data-i18n="design.materials.windowsSpec">Triple-glazed, thermally broken aluminum</td><td data-i18n="design.materials.windowsSupp">Sch&uuml;co</td></tr>
+                <tr class="border-b border-[var(--arc-border)]"><td class="py-2" data-i18n="design.materials.lighting">Lighting</td><td data-i18n="design.materials.lightingSpec">Recessed LED + pendant (Corian diffusers)</td><td data-i18n="design.materials.lightingSupp">Viabizzuno</td></tr>
+                <tr><td class="py-2" data-i18n="design.materials.sanitary">Sanitary</td><td data-i18n="design.materials.sanitarySpec">Wall-hung geometric basins</td><td data-i18n="design.materials.sanitarySupp">Antonio Lupi</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="lg:col-span-2">
+          <div class="arc-card p-6 sticky top-28">
+            <span class="arc-badge text-xs mb-3" data-i18n="design.sidebar.badge">Modern Contemporary</span>
+            <h2 class="text-2xl font-bold mb-1" data-i18n="design.sidebar.title">Villa Azure</h2>
+            <div class="flex items-center gap-1 text-amber-500 text-sm mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span class="text-[var(--arc-text-secondary)] ml-1" data-i18n="design.sidebar.reviews">(24 reviews)</span></div>
+            <p class="text-sm text-[var(--arc-text-secondary)] mb-6" data-i18n="design.sidebar.desc">A sculptural contemporary residence perched on the Costa Brava cliffs, designed to maximize ocean views while minimizing thermal gain through deep overhangs and cross-ventilation.</p>
+            <div class="space-y-3 mb-6">
+              <div class="flex justify-between text-sm py-2 border-b border-[var(--arc-border)]"><span class="text-[var(--arc-text-secondary)]" data-i18n="design.sidebar.license">License Type</span><span class="font-medium" data-i18n="design.sidebar.licenseVal">Single Site</span></div>
+              <div class="flex justify-between text-sm py-2 border-b border-[var(--arc-border)]"><span class="text-[var(--arc-text-secondary)]" data-i18n="design.sidebar.price">Price</span><span class="font-semibold gold-text text-lg" data-i18n="design.sidebar.priceVal">$4,900</span></div>
+              <div class="flex justify-between text-sm py-2 border-b border-[var(--arc-border)]"><span class="text-[var(--arc-text-secondary)]" data-i18n="design.sidebar.dwg">With DWG Source</span><span class="font-medium" data-i18n="design.sidebar.dwgVal">+$2,500</span></div>
+              <div class="flex justify-between text-sm py-2"><span class="text-[var(--arc-text-secondary)]" data-i18n="design.sidebar.delivery">Delivery</span><span class="font-medium" data-i18n="design.sidebar.deliveryVal">Instant Download</span></div>
+            </div>
+            <button class="btn-primary w-full py-3 mb-3" data-i18n="design.sidebar.purchase"><i class="fas fa-download mr-2"></i>Purchase Blueprint</button>
+            <button class="btn-ghost w-full py-3" data-i18n="design.sidebar.favorite"><i class="fas fa-heart mr-2"></i>Save to Favorites</button>
+            <div class="mt-6 pt-4 border-t border-[var(--arc-border)] text-xs text-[var(--arc-text-secondary)] text-center" data-i18n="design.sidebar.designedBy">Designed by <a href="profile.html" class="gold-text hover:underline">Leandro Costa</a> &middot; 2024 Edition</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="relative z-10 border-t border-[var(--arc-border)] py-10" style="background: var(--arc-surface);">
+  <div class="arc-container">
+    <div class="grid md:grid-cols-4 gap-8">
+      <div><a href="index.html" class="arc-logo text-xl mb-3 inline-block"><span>Arc</span>Studio</a><p class="text-sm text-[var(--arc-text-secondary)] mt-2" data-i18n="footer.desc">Premium architectural design studio specializing in luxury residential projects worldwide since 2012.</p></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.explore">Explore</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li><a href="portfolio.html" class="hover:text-gold" data-i18n="footer.portfolio">Portfolio</a></li><li><a href="architects.html" class="hover:text-gold" data-i18n="footer.architects">Architects</a></li><li><a href="pricing.html" class="hover:text-gold" data-i18n="footer.pricing">Pricing</a></li><li><a href="blog.html" class="hover:text-gold" data-i18n="footer.blog">Blog</a></li></ul></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.support">Support</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li><a href="#" class="hover:text-gold" data-i18n="footer.contactUs">Contact Us</a></li><li><a href="#" class="hover:text-gold" data-i18n="footer.faqs">FAQs</a></li><li><a href="#" class="hover:text-gold" data-i18n="footer.privacy">Privacy Policy</a></li><li><a href="#" class="hover:text-gold" data-i18n="footer.terms">Terms of Service</a></li></ul></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.contact">Contact</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li><i class="fas fa-map-marker-alt w-5 gold-text"></i> <span data-i18n="footer.address">42 Design District, Barcelona</span></li><li><i class="fas fa-phone w-5 gold-text"></i> <span data-i18n="footer.phone">+34 93 123 4567</span></li><li><i class="fas fa-envelope w-5 gold-text"></i> <span data-i18n="footer.email">hello@arcstudio.com</span></li></ul></div>
+    </div>
+    <div class="border-t border-[var(--arc-border)] mt-10 pt-6 text-center text-sm text-[var(--arc-text-secondary)]" data-i18n="footer.copyright">&copy; 2024 ArcStudio. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>

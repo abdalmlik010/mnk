@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="meta.title">Design Request — ArcStudio Custom Architecture</title>
+<meta name="description" content="Start your custom luxury home design request. Three simple steps: tell us your dimensions, preferences, and contact details.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        gold: { DEFAULT: '#c5a880', light: '#dcc8a8', dark: '#a88b5e' },
+        slate: { 950: '#090d16', 900: '#0f172a', 800: '#1e293b', 700: '#334155' }
+      }
+    }
+  }
+}
+</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+(function(){var t=localStorage.getItem('arcstudio-theme');if(t==='dark'){document.documentElement.classList.add('dark');}var l=localStorage.getItem('arcstudio-lang');if(l==='ar'){document.documentElement.setAttribute('dir','rtl');document.documentElement.setAttribute('lang','ar');}})();
+</script>
+</head>
+<body>
+<div class="arc-bg-lines">
+  <div class="glow-line gl-line-1"></div>
+  <div class="glow-line gl-line-2"></div>
+  <div class="glow-line gl-line-3"></div>
+  <div class="glow-line gl-line-4"></div>
+  <div class="glow-line gl-line-5"></div>
+  <div class="glow-line gl-line-6"></div>
+  <div class="glow-line gl-line-7"></div>
+</div>
+
+<header class="arc-header">
+  <div class="arc-header-inner">
+    <a href="index.html" class="arc-logo" data-i18n="nav.logo"><span>Arc</span>Studio</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <nav class="arc-nav" id="arcNav">
+      <div class="lg:hidden flex items-center justify-center gap-4 px-3 py-3 border-b border-[var(--arc-border)]">
+        <button class="lang-toggle" aria-label="Toggle language" style="position:static;width:auto;height:auto;padding:6px 14px;border-radius:8px;font-size:0.8rem;">AR</button>
+        <span class="text-xs text-[var(--arc-text-secondary)]">|</span>
+        <button class="theme-toggle" aria-label="Toggle theme" style="position:static;width:auto;height:auto;padding:6px 14px;border-radius:8px;"><i class="fas fa-moon"></i></button>
+      </div>
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a>
+      <a href="wizard.html" data-i18n="nav.designRequest">Design Request</a>
+      <a href="architects.html" data-i18n="nav.architects">Architects</a>
+      <a href="pricing.html" data-i18n="nav.pricing">Pricing</a>
+      <a href="dashboard.html" data-i18n="nav.dashboard">Dashboard</a>
+      <a href="blog.html" data-i18n="nav.blog">Blog</a>
+      <div class="lg:hidden flex flex-col gap-2 px-3 pt-3 mt-2 border-t border-[var(--arc-border)]">
+        <a href="login.html" class="btn-ghost text-center w-full" data-i18n="header.signIn">Sign In</a>
+        <a href="register.html" class="btn-primary text-center w-full" data-i18n="header.register">Register</a>
+      </div>
+    </nav>
+    <div class="arc-header-actions hidden lg:flex">
+      <button class="lang-toggle" id="langToggle" aria-label="Toggle language">AR</button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+      <a href="login.html" class="btn-ghost" data-i18n="header.signIn">Sign In</a>
+      <a href="register.html" class="btn-primary" data-i18n="header.register">Register</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="arc-section relative z-10 pt-20">
+    <div class="arc-container max-w-3xl mx-auto">
+      <div class="mb-4"><button class="back-btn" data-i18n="back.btn"><i class="fas fa-arrow-left"></i> Back</button></div>
+      <div class="text-center mb-10">
+        <h1 class="section-title"><span class="gold-text" data-i18n="wizard.title">Custom Design</span> <span class="gold-text" data-i18n="wizard.titleHighlight">Request</span></h1>
+        <p class="section-subtitle mx-auto" data-i18n="wizard.subtitle">Complete the 3-step builder below. Our lead architects will review your brief and respond within 48 hours with a preliminary concept and fee proposal.</p>
+      </div>
+
+      <div class="flex items-center justify-center mb-10">
+        <div class="wizard-step-indicator">
+          <div class="wizard-dot active"><span data-i18n="wizard.stepNum">1</span></div>
+          <div class="wizard-line"></div>
+          <div class="wizard-dot"><span data-i18n="wizard.stepNum">2</span></div>
+          <div class="wizard-line"></div>
+          <div class="wizard-dot"><span data-i18n="wizard.stepNum">3</span></div>
+        </div>
+      </div>
+
+      <form id="wizardForm">
+        <div class="wizard-step active arc-card p-8" data-step="1">
+          <h2 class="text-2xl font-bold mb-6"><span class="gold-text" data-i18n="wizard.step1.title">Step 1: Dimensions &amp; Site</span></h2>
+          <div class="grid md:grid-cols-2 gap-5">
+            <div><label class="block text-sm font-medium mb-1.5" data-i18n="wizard.step1.area">Total Area (sq ft)</label><select class="arc-select"><option data-i18n="wizard.step1.area1">Under 2,500</option><option data-i18n="wizard.step1.area2" selected>2,500 – 5,000</option><option data-i18n="wizard.step1.area3">5,000 – 10,000</option><option data-i18n="wizard.step1.area4">10,000+</option></select></div>
+            <div><label class="block text-sm font-medium mb-1.5" data-i18n="wizard.step1.bedrooms">Bedrooms</label><select class="arc-select"><option>2</option><option selected>3</option><option>4</option><option>5+</option></select></div>
+            <div><label class="block text-sm font-medium mb-1.5" data-i18n="wizard.step1.bathrooms">Bathrooms</label><select class="arc-select"><option>2</option><option selected>3</option><option>4</option><option>5+</option></select></div>
+            <div><label class="block text-sm font-medium mb-1.5" data-i18n="wizard.step1.floors">Number of Floors</label><select class="arc-select"><option data-i18n="wizard.step1.floors1">1 (Single Story)</option><option data-i18n="wizard.step1.floors2" selected>2</option><option data-i18n="wizard.step1.floors3">3</option><option data-i18n="wizard.step1.floors4">4+</option></select></div>
+            <div class="md:col-span-2"><label class="block text-sm font-medium mb-1.5" data-i18n="wizard.step1.site">Site Description</label><textarea class="arc-input h-24" data-i18n-placeholder="wizard.step1.sitePlaceholder" placeholder="Describe your plot: topography, orientation, views, existing vegetation, access constraints..."></textarea></div>
+          </div>
+          <div class="flex justify-end mt-8"><button type="button" class="wizard-next btn-primary px-8 py-3" data-i18n="wizard.next">Next Step <i class="fas fa-arrow-right ml-2"></i></button></div>
+        </div>
+
+        <div class="wizard-step arc-card p-8" data-step="2">
+          <h2 class="text-2xl font-bold mb-6"><span class="gold-text" data-i18n="wizard.step2.title">Step 2: Framework &amp; Style</span></h2>
+          <div class="grid md:grid-cols-2 gap-5">
+            <div><label class="block text-sm font-medium mb-1.5" data-i18n="wizard.step2.style">Architectural Style</label><select class="arc-select"><option>Modern Contemporary</option><option>Mediterranean Revival</option><option>Minimalist</option><option>Tropical Modern</option><option>Art Deco</option></select></div>
+            <div><label class="block text-sm font-medium mb-1.5" data-i18n="wizard.step2.structure">Structural System</label><select class="arc-select"><option data-i18n="wizard.step2.structure1">Reinforced Concrete</option><option data-i18n="wizard.step2.structure2">Steel Frame</option><option data-i18n="wizard.step2.structure3">Cross-Laminated Timber</option><option data-i18n="wizard.step2.structure4">Masonry</option></select></div>
+            <div><label class="block text-sm font-medium mb-1.5" data-i18n="wizard.step2.exterior">Exterior Finish</label><select class="arc-select"><option data-i18n="wizard.step2.exterior1">Stone &amp; Stucco</option><option data-i18n="wizard.step2.exterior2">Glass Curtain Wall</option><option data-i18n="wizard.step2.exterior3">Timber Cladding</option><option data-i18n="wizard.step2.exterior4">Brick &amp; Terracotta</option></select></div>
+            <div><label class="block text-sm font-medium mb-1.5" data-i18n="wizard.step2.roof">Roof Type</label><select class="arc-select"><option data-i18n="wizard.step2.roof1">Flat (Green Roof)</option><option data-i18n="wizard.step2.roof2">Pitched (Clay Tile)</option><option data-i18n="wizard.step2.roof3">Shed</option><option data-i18n="wizard.step2.roof4">Butterfly</option></select></div>
+            <div class="md:col-span-2"><label class="block text-sm font-medium mb-1.5" data-i18n="wizard.step2.requirements">Special Requirements</label><textarea class="arc-input h-24" data-i18n-placeholder="wizard.step2.requirementsPlaceholder" placeholder="Home office, guest suite, wine cellar, home theater, elevator, infinity pool, solar array..."></textarea></div>
+          </div>
+          <div class="flex justify-between mt-8"><button type="button" class="wizard-prev btn-ghost px-6 py-3" data-i18n="wizard.prev"><i class="fas fa-arrow-left mr-2"></i> Previous</button><button type="button" class="wizard-next btn-primary px-8 py-3" data-i18n="wizard.next">Next Step <i class="fas fa-arrow-right ml-2"></i></button></div>
+        </div>
+
+        <div class="wizard-step arc-card p-8" data-step="3">
+          <h2 class="text-2xl font-bold mb-6"><span class="gold-text" data-i18n="wizard.step3.title">Step 3: Your Information</span></h2>
+          <div class="grid md:grid-cols-2 gap-5">
+            <div><label class="block text-sm font-medium mb-1.5" data-i18n="wizard.step3.name">Full Name</label><input type="text" class="arc-input" data-i18n-placeholder="wizard.step3.namePlaceholder" placeholder="John Doe" required></div>
+            <div><label class="block text-sm font-medium mb-1.5" data-i18n="wizard.step3.email">Email Address</label><input type="email" class="arc-input" data-i18n-placeholder="wizard.step3.emailPlaceholder" placeholder="john@example.com" required></div>
+            <div><label class="block text-sm font-medium mb-1.5" data-i18n="wizard.step3.phone">Phone Number</label><input type="tel" class="arc-input" data-i18n-placeholder="wizard.step3.phonePlaceholder" placeholder="+1 555 123 4567"></div>
+            <div><label class="block text-sm font-medium mb-1.5" data-i18n="wizard.step3.country">Country / Region</label><select class="arc-select"><option>United States</option><option>Spain</option><option>Italy</option><option>Portugal</option><option>Greece</option><option>Mexico</option><option>Australia</option><option>Singapore</option><option>United Arab Emirates</option></select></div>
+            <div class="md:col-span-2"><label class="block text-sm font-medium mb-1.5" data-i18n="wizard.step3.timeline">Project Timeline</label><select class="arc-select"><option data-i18n="wizard.step3.timeline1">As soon as possible (urgent)</option><option data-i18n="wizard.step3.timeline2" selected>Within 3 – 6 months</option><option data-i18n="wizard.step3.timeline3">6 – 12 months</option><option data-i18n="wizard.step3.timeline4">Exploring ideas (no fixed date)</option></select></div>
+          </div>
+          <div class="flex justify-between mt-8"><button type="button" class="wizard-prev btn-ghost px-6 py-3" data-i18n="wizard.prev"><i class="fas fa-arrow-left mr-2"></i> Previous</button><button type="submit" class="btn-primary px-10 py-3" data-i18n="wizard.submit"><i class="fas fa-paper-plane mr-2"></i>Submit Request</button></div>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="relative z-10 border-t border-[var(--arc-border)] py-10" style="background: var(--arc-surface);">
+  <div class="arc-container">
+    <div class="grid md:grid-cols-4 gap-8">
+      <div><a href="index.html" class="arc-logo text-xl mb-3 inline-block" data-i18n="nav.logo"><span>Arc</span>Studio</a><p class="text-sm text-[var(--arc-text-secondary)] mt-2" data-i18n="footer.description">Premium architectural design studio specializing in luxury residential projects worldwide since 2012.</p></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.explore">Explore</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li><a href="portfolio.html" class="hover:text-gold" data-i18n="footer.portfolio">Portfolio</a></li><li><a href="architects.html" class="hover:text-gold" data-i18n="footer.architects">Architects</a></li><li><a href="pricing.html" class="hover:text-gold" data-i18n="footer.pricing">Pricing</a></li><li><a href="blog.html" class="hover:text-gold" data-i18n="footer.blog">Blog</a></li></ul></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.support">Support</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li><a href="#" class="hover:text-gold" data-i18n="footer.contactUs">Contact Us</a></li><li><a href="#" class="hover:text-gold" data-i18n="footer.faqs">FAQs</a></li><li><a href="#" class="hover:text-gold" data-i18n="footer.privacyPolicy">Privacy Policy</a></li><li><a href="#" class="hover:text-gold" data-i18n="footer.termsOfService">Terms of Service</a></li></ul></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.contact">Contact</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li><i class="fas fa-map-marker-alt w-5 gold-text"></i> <span data-i18n="footer.address">42 Design District, Barcelona</span></li><li><i class="fas fa-phone w-5 gold-text"></i> <span data-i18n="footer.phone">+34 93 123 4567</span></li><li><i class="fas fa-envelope w-5 gold-text"></i> <span data-i18n="footer.email">hello@arcstudio.com</span></li></ul></div>
+    </div>
+    <div class="border-t border-[var(--arc-border)] mt-10 pt-6 text-center text-sm text-[var(--arc-text-secondary)]" data-i18n="footer.copyright">&copy; 2024 ArcStudio. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>

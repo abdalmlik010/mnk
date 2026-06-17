@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — ArcStudio Architecture Journal</title>
+<meta name="description" content="ArcStudio's architecture blog: sustainable thermal concrete, biophilic design trends, smart home integration, and landscape methodologies.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        gold: { DEFAULT: '#c5a880', light: '#dcc8a8', dark: '#a88b5e' },
+        slate: { 950: '#090d16', 900: '#0f172a', 800: '#1e293b', 700: '#334155' }
+      }
+    }
+  }
+}
+</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+(function(){var t=localStorage.getItem('arcstudio-theme');if(t==='dark'){document.documentElement.classList.add('dark');}var l=localStorage.getItem('arcstudio-lang');if(l==='ar'){document.documentElement.setAttribute('dir','rtl');document.documentElement.setAttribute('lang','ar');}})();
+</script>
+</head>
+<body>
+<div class="arc-bg-lines">
+  <div class="glow-line gl-line-1"></div>
+  <div class="glow-line gl-line-2"></div>
+  <div class="glow-line gl-line-3"></div>
+  <div class="glow-line gl-line-4"></div>
+  <div class="glow-line gl-line-5"></div>
+  <div class="glow-line gl-line-6"></div>
+  <div class="glow-line gl-line-7"></div>
+</div>
+
+<header class="arc-header">
+  <div class="arc-header-inner">
+    <a href="index.html" class="arc-logo"><span>Arc</span>Studio</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <nav class="arc-nav" id="arcNav">
+      <div class="lg:hidden flex items-center justify-center gap-4 px-3 py-3 border-b border-[var(--arc-border)]">
+        <button class="lang-toggle" aria-label="Toggle language" style="position:static;width:auto;height:auto;padding:6px 14px;border-radius:8px;font-size:0.8rem;">AR</button>
+        <span class="text-xs text-[var(--arc-text-secondary)]">|</span>
+        <button class="theme-toggle" aria-label="Toggle theme" style="position:static;width:auto;height:auto;padding:6px 14px;border-radius:8px;"><i class="fas fa-moon"></i></button>
+      </div>
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a>
+      <a href="wizard.html" data-i18n="nav.designRequest">Design Request</a>
+      <a href="architects.html" data-i18n="nav.architects">Architects</a>
+      <a href="pricing.html" data-i18n="nav.pricing">Pricing</a>
+      <a href="dashboard.html" data-i18n="nav.dashboard">Dashboard</a>
+      <a href="blog.html" data-i18n="nav.blog">Blog</a>
+      <div class="lg:hidden flex flex-col gap-2 px-3 pt-3 mt-2 border-t border-[var(--arc-border)]">
+        <a href="login.html" class="btn-ghost text-center w-full" data-i18n="header.signIn">Sign In</a>
+        <a href="register.html" class="btn-primary text-center w-full" data-i18n="header.register">Register</a>
+      </div>
+    </nav>
+    <div class="arc-header-actions hidden lg:flex">
+      <button class="lang-toggle" id="langToggle" aria-label="Toggle language">AR</button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+      <a href="login.html" class="btn-ghost" data-i18n="header.signIn">Sign In</a>
+      <a href="register.html" class="btn-primary" data-i18n="header.register">Register</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="arc-section relative z-10 pt-20">
+    <div class="arc-container">
+      <div class="mb-3"><button class="back-btn"><i class="fas fa-arrow-left"></i> <span data-i18n="back.btn">Back</span></button></div>
+      <div class="text-center mb-14">
+        <h1 class="section-title" data-i18n="blog.title">ArcStudio <span class="gold-text">Journal</span></h1>
+        <p class="section-subtitle mx-auto" data-i18n="blog.subtitle">Thought leadership on luxury residential architecture — sustainable materials, smart technology, biophilic design, and landscape integration.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <article class="blog-card arc-card p-5">
+          <div class="arc-card-image-frame mb-4 h-48"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&h=400&fit=crop" alt="Thermal Concrete" class="w-full h-full object-cover"></div>
+          <span class="arc-badge mb-2 inline-block" data-i18n="trends.card1.badge">Sustainable Materials</span>
+          <h2 class="text-lg font-bold mb-2 leading-snug">Thermal Concrete: The Future of Passive Housing in Mediterranean Climates</h2>
+          <p class="text-sm text-[var(--arc-text-secondary)] mb-4">High-mass concrete envelopes can reduce HVAC energy consumption by up to 42% compared to standard timber-frame construction. We analyze three ArcStudio projects using ICF (Insulated Concrete Form) systems and their measured thermal performance over 24-month monitoring periods. Data shows concrete's phase shift lag of 10–12 hours perfectly aligns with diurnal temperature cycles in coastal Spain and Italy.</p>
+          <div class="flex items-center justify-between text-xs text-[var(--arc-text-secondary)]"><span><i class="far fa-calendar mr-1"></i> Jun 10, 2024</span><span><i class="far fa-clock mr-1"></i> 8 min read</span></div>
+        </article>
+
+        <article class="blog-card arc-card p-5">
+          <div class="arc-card-image-frame mb-4 h-48"><img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=600&h=400&fit=crop" alt="Biophilic Design" class="w-full h-full object-cover"></div>
+          <span class="arc-badge mb-2 inline-block" data-i18n="trends.card2.badge">Biophilic Design</span>
+          <h2 class="text-lg font-bold mb-2 leading-snug">Bringing the Outdoors In: Biophilic Strategies for Luxury Residences</h2>
+          <p class="text-sm text-[var(--arc-text-secondary)] mb-4">From Atelier Ten's living wall systems to automated cross-ventilation shafts, biophilic architecture is redefining luxury. This piece explores four key biophilic interventions: internal courtyard gardens, natural daylight tunnels, green buffer zones, and water features integrated with HVAC humidity recovery. Case study: the 12-meter vertical garden at Casa Mare reduces ambient temperature by 4&deg;C in adjacent rooms.</p>
+          <div class="flex items-center justify-between text-xs text-[var(--arc-text-secondary)]"><span><i class="far fa-calendar mr-1"></i> May 28, 2024</span><span><i class="far fa-clock mr-1"></i> 11 min read</span></div>
+        </article>
+
+        <article class="blog-card arc-card p-5">
+          <div class="arc-card-image-frame mb-4 h-48"><img src="https://images.unsplash.com/photo-1600607687644-c94bfe1a55f7?w=600&h=400&fit=crop" alt="Smart Home" class="w-full h-full object-cover"></div>
+          <span class="arc-badge mb-2 inline-block" data-i18n="trends.card3.badge">Smart Technology</span>
+          <h2 class="text-lg font-bold mb-2 leading-snug">IoT-Integrated Luxury: How KNX and Adaptive Lighting Redefine the Connected Villa</h2>
+          <p class="text-sm text-[var(--arc-text-secondary)] mb-4">The modern luxury villa demands seamless integration of lighting, shading, HVAC, audio, and security. We review the KNX building automation standard deployed across ArcStudio's portfolio — from adaptive circadian lighting systems that shift from 2,700K to 6,500K throughout the day to motorized external louvers responding to real-time solar radiation data.</p>
+          <div class="flex items-center justify-between text-xs text-[var(--arc-text-secondary)]"><span><i class="far fa-calendar mr-1"></i> May 15, 2024</span><span><i class="far fa-clock mr-1"></i> 6 min read</span></div>
+        </article>
+
+        <article class="blog-card arc-card p-5">
+          <div class="arc-card-image-frame mb-4 h-48"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&h=400&fit=crop" alt="Landscape Design" class="w-full h-full object-cover"></div>
+          <span class="arc-badge mb-2 inline-block" data-i18n="landscape">Landscape</span>
+          <h2 class="text-lg font-bold mb-2 leading-snug">Landscape as Architecture: Xeriscaping and Native Planting in Arid Luxury Developments</h2>
+          <p class="text-sm text-[var(--arc-text-secondary)] mb-4">A deep dive into drought-tolerant landscape design for high-end villas in water-scarce regions. We cover substrate engineering, drip irrigation zoning, and plant palettes featuring Agave americana, Stipa tenacissima, and Olea europaea. Data from the Altea Hills project shows 73% reduction in irrigation water use versus traditional Mediterranean garden schemes.</p>
+          <div class="flex items-center justify-between text-xs text-[var(--arc-text-secondary)]"><span><i class="far fa-calendar mr-1"></i> Apr 29, 2024</span><span><i class="far fa-clock mr-1"></i> 9 min read</span></div>
+        </article>
+
+        <article class="blog-card arc-card p-5">
+          <div class="arc-card-image-frame mb-4 h-48"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&h=400&fit=crop" alt="Passive Design" class="w-full h-full object-cover"></div>
+          <span class="arc-badge mb-2 inline-block" data-i18n="passive">Passive Design</span>
+          <h2 class="text-lg font-bold mb-2 leading-snug">Passive House for Warm Climates: Adapting the PHI Standard to Mediterranean Villas</h2>
+          <p class="text-sm text-[var(--arc-text-secondary)] mb-4">Can the rigorous Passive House standard work in Spain's coastal heat? We examine three ArcStudio-certified projects achieving PHI Classic certification with cooling demands below 15 kWh/m&sup2;/yr. Key adaptations: night-flush ventilation strategies, external solar shading with automated controls, and high-albedo green roofs reducing UHI effect.</p>
+          <div class="flex items-center justify-between text-xs text-[var(--arc-text-secondary)]"><span><i class="far fa-calendar mr-1"></i> Apr 12, 2024</span><span><i class="far fa-clock mr-1"></i> 7 min read</span></div>
+        </article>
+
+        <article class="blog-card arc-card p-5">
+          <div class="arc-card-image-frame mb-4 h-48"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop" alt="Material Innovation" class="w-full h-full object-cover"></div>
+          <span class="arc-badge mb-2 inline-block" data-i18n="material">Material Innovation</span>
+          <h2 class="text-lg font-bold mb-2 leading-snug">Cross-Laminated Timber in Luxury Residential: Structural Performance and Aesthetic Integration</h2>
+          <p class="text-sm text-[var(--arc-text-secondary)] mb-4">CLT is gaining traction in high-end residential design as a renewable alternative to concrete and steel. We review Acoustic performance (Rw 57 dB for 200mm panels), fire resistance (F30/60 ratings), and carbon sequestration metrics. Featured project: Zen Pavilion's exposed CLT ceilings and cantilevered balcony structures using locally sourced European spruce.</p>
+          <div class="flex items-center justify-between text-xs text-[var(--arc-text-secondary)]"><span><i class="far fa-calendar mr-1"></i> Mar 30, 2024</span><span><i class="far fa-clock mr-1"></i> 10 min read</span></div>
+        </article>
+      </div>
+
+      <div class="text-center mt-12"><button class="btn-ghost px-8 py-3" data-i18n="blog.loadMore">Load More Articles <i class="fas fa-chevron-down ml-2"></i></button></div>
+    </div>
+  </section>
+</main>
+
+<footer class="relative z-10 border-t border-[var(--arc-border)] py-10" style="background: var(--arc-surface);">
+  <div class="arc-container">
+    <div class="grid md:grid-cols-4 gap-8">
+      <div><a href="index.html" class="arc-logo text-xl mb-3 inline-block"><span>Arc</span>Studio</a><p class="text-sm text-[var(--arc-text-secondary)] mt-2" data-i18n="footer.desc">Premium architectural design studio specializing in luxury residential projects worldwide since 2012.</p></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.explore">Explore</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li><a href="portfolio.html" class="hover:text-gold" data-i18n="footer.explorePortfolio">Portfolio</a></li><li><a href="architects.html" class="hover:text-gold" data-i18n="footer.exploreArchitects">Architects</a></li><li><a href="pricing.html" class="hover:text-gold" data-i18n="footer.explorePricing">Pricing</a></li><li><a href="blog.html" class="hover:text-gold" data-i18n="footer.exploreBlog">Blog</a></li></ul></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.support">Support</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li><a href="#" class="hover:text-gold" data-i18n="footer.contactUs">Contact Us</a></li><li><a href="#" class="hover:text-gold" data-i18n="footer.faqs">FAQs</a></li><li><a href="#" class="hover:text-gold" data-i18n="footer.privacy">Privacy Policy</a></li><li><a href="#" class="hover:text-gold" data-i18n="footer.terms">Terms of Service</a></li></ul></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.contact">Contact</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li><i class="fas fa-map-marker-alt w-5 gold-text"></i> <span data-i18n="footer.address">42 Design District, Barcelona</span></li><li><i class="fas fa-phone w-5 gold-text"></i> <span data-i18n="footer.phone">+34 93 123 4567</span></li><li><i class="fas fa-envelope w-5 gold-text"></i> <span data-i18n="footer.email">hello@arcstudio.com</span></li></ul></div>
+    </div>
+    <div class="border-t border-[var(--arc-border)] mt-10 pt-6 text-center text-sm text-[var(--arc-text-secondary)]" data-i18n="footer.copyright">&copy; 2024 ArcStudio. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>

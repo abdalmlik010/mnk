@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ArcStudio — Luxury House Designs & Architecture Portfolio</title>
+<meta name="description" content="ArcStudio: Premium luxury house designs, custom architecture blueprints, and world-class villa planning by master architects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        gold: { DEFAULT: '#c5a880', light: '#dcc8a8', dark: '#a88b5e' },
+        slate: { 950: '#090d16', 900: '#0f172a', 800: '#1e293b', 700: '#334155' }
+      }
+    }
+  }
+}
+</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+(function(){var t=localStorage.getItem('arcstudio-theme');if(t==='dark'){document.documentElement.classList.add('dark');}var l=localStorage.getItem('arcstudio-lang');if(l==='ar'){document.documentElement.setAttribute('dir','rtl');document.documentElement.setAttribute('lang','ar');}})();
+</script>
+</head>
+<body>
+<div class="arc-bg-lines">
+  <div class="glow-line gl-line-1"></div>
+  <div class="glow-line gl-line-2"></div>
+  <div class="glow-line gl-line-3"></div>
+  <div class="glow-line gl-line-4"></div>
+  <div class="glow-line gl-line-5"></div>
+  <div class="glow-line gl-line-6"></div>
+  <div class="glow-line gl-line-7"></div>
+</div>
+
+<header class="arc-header">
+  <div class="arc-header-inner">
+    <a href="index.html" class="arc-logo"><span>Arc</span>Studio</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <nav class="arc-nav" id="arcNav">
+      <div class="lg:hidden flex items-center justify-center gap-4 px-3 py-3 border-b border-[var(--arc-border)]">
+        <button class="lang-toggle" aria-label="Toggle language" style="position:static;width:auto;height:auto;padding:6px 14px;border-radius:8px;font-size:0.8rem;">AR</button>
+        <span class="text-xs text-[var(--arc-text-secondary)]">|</span>
+        <button class="theme-toggle" aria-label="Toggle theme" style="position:static;width:auto;height:auto;padding:6px 14px;border-radius:8px;"><i class="fas fa-moon"></i></button>
+      </div>
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a>
+      <a href="wizard.html" data-i18n="nav.designRequest">Design Request</a>
+      <a href="architects.html" data-i18n="nav.architects">Architects</a>
+      <a href="pricing.html" data-i18n="nav.pricing">Pricing</a>
+      <a href="dashboard.html" data-i18n="nav.dashboard">Dashboard</a>
+      <a href="blog.html" data-i18n="nav.blog">Blog</a>
+      <div class="lg:hidden flex flex-col gap-2 px-3 pt-3 mt-2 border-t border-[var(--arc-border)]">
+        <a href="login.html" class="btn-ghost text-center w-full" data-i18n="header.signIn">Sign In</a>
+        <a href="register.html" class="btn-primary text-center w-full" data-i18n="header.register">Register</a>
+      </div>
+    </nav>
+    <div class="arc-header-actions hidden lg:flex">
+      <button class="lang-toggle" id="langToggle" aria-label="Toggle language">AR</button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+      <a href="login.html" class="btn-ghost" data-i18n="header.signIn">Sign In</a>
+      <a href="register.html" class="btn-primary" data-i18n="header.register">Register</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="arc-section relative z-10 pt-24 pb-16" style="background: transparent;">
+    <div class="arc-container">
+      <div class="max-w-3xl mx-auto text-center">
+        <div class="mb-4"><span class="arc-badge text-sm tracking-widest uppercase" data-i18n="hero.badge">Since 2012 — Award-Winning Designs</span></div>
+        <h1 class="section-title text-5xl md:text-6xl leading-tight mb-6" data-i18n="hero.title">Where Architectural<br><span class="gold-text">Excellence</span> Meets Luxury Living</h1>
+        <p class="section-subtitle mx-auto text-lg mb-10" data-i18n="hero.subtitle">ArcStudio delivers bespoke villa designs, coastal retreats, and contemporary residences crafted by the world's leading architects. Over 1,200 projects realized across 34 countries.</p>
+        <form id="homeSearchForm" class="flex flex-wrap gap-4 justify-center max-w-2xl mx-auto">
+          <select id="searchStyle" class="arc-select w-auto min-w-[160px]">
+            <option value="" data-i18n="search.style">Architectural Style</option>
+            <option value="modern" data-i18n="search.style.modern">Modern Contemporary</option>
+            <option value="mediterranean" data-i18n="search.style.mediterranean">Mediterranean Revival</option>
+            <option value="minimalist" data-i18n="search.style.minimalist">Minimalist</option>
+            <option value="tropical" data-i18n="search.style.tropical">Tropical Modern</option>
+          </select>
+          <select id="searchSize" class="arc-select w-auto min-w-[160px]">
+            <option value="" data-i18n="search.size">Property Size</option>
+            <option value="small" data-i18n="search.size.small">Under 2,500 sq ft</option>
+            <option value="medium" data-i18n="search.size.medium">2,500–5,000 sq ft</option>
+            <option value="large" data-i18n="search.size.large">5,000–10,000 sq ft</option>
+            <option value="estate" data-i18n="search.size.estate">10,000+ sq ft</option>
+          </select>
+          <select id="searchRooms" class="arc-select w-auto min-w-[160px]">
+            <option value="" data-i18n="search.rooms">Bedrooms</option>
+            <option value="2" data-i18n="search.rooms.2">2 Bedrooms</option>
+            <option value="3" data-i18n="search.rooms.3">3 Bedrooms</option>
+            <option value="4" data-i18n="search.rooms.4">4 Bedrooms</option>
+            <option value="5" data-i18n="search.rooms.5">5+ Bedrooms</option>
+          </select>
+          <button type="submit" class="btn-primary px-8 py-3 text-base"><i class="fas fa-search mr-2"></i><span data-i18n="search.explore">Explore Designs</span></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="arc-section relative z-10">
+    <div class="arc-container">
+      <div class="flex items-end justify-between mb-12">
+        <div>
+          <h2 class="section-title" data-i18n="featured.title">Featured <span class="gold-text">Blueprints</span></h2>
+          <p class="section-subtitle" data-i18n="featured.subtitle">Curated collection of our most requested luxury villa layouts and residential floor plans.</p>
+        </div>
+        <a href="portfolio.html" class="btn-primary px-6 py-2.5 text-sm whitespace-nowrap"><span data-i18n="featured.viewAll">View All</span> <i class="fas fa-arrow-right ml-2"></i></a>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="arc-card p-5">
+          <div class="arc-card-image-frame mb-4 h-52 bg-slate-700/20 flex items-center justify-center text-slate-500">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop" alt="Villa Azure" class="w-full h-full object-cover">
+          </div>
+          <span class="arc-badge mb-2 inline-block" data-i18n="search.style.modern">Modern Contemporary</span>
+          <h3 class="text-xl font-semibold mb-1" data-i18n="featured.card1.title">Villa Azure</h3>
+          <p class="text-sm text-[var(--arc-text-secondary)] mb-3" data-i18n="featured.card1.specs">4 BR · 3,850 sq ft · Infinity Pool · Smart Home Ready</p>
+          <div class="flex items-center gap-1 text-amber-500 text-sm mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span class="text-[var(--arc-text-secondary)] ml-1" data-i18n="featured.card1.reviews">(24 reviews)</span></div>
+          <a href="design-single.html?id=azure" class="text-gold text-sm font-medium hover:underline"><span data-i18n="featured.card1.action">View Blueprint</span> <i class="fas fa-arrow-right ml-1"></i></a>
+        </div>
+        <div class="arc-card p-5">
+          <div class="arc-card-image-frame mb-4 h-52 bg-slate-700/20 flex items-center justify-center text-slate-500">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&h=400&fit=crop" alt="Casa Mare" class="w-full h-full object-cover">
+          </div>
+          <span class="arc-badge mb-2 inline-block" data-i18n="search.style.mediterranean">Mediterranean Revival</span>
+          <h3 class="text-xl font-semibold mb-1" data-i18n="featured.card2.title">Casa Mare</h3>
+          <p class="text-sm text-[var(--arc-text-secondary)] mb-3" data-i18n="featured.card2.specs">5 BR · 5,200 sq ft · Courtyard · Sea-Facing Terrace</p>
+          <div class="flex items-center gap-1 text-amber-500 text-sm mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span class="text-[var(--arc-text-secondary)] ml-1" data-i18n="featured.card2.reviews">(18 reviews)</span></div>
+          <a href="design-single.html?id=mare" class="text-gold text-sm font-medium hover:underline"><span data-i18n="featured.card2.action">View Blueprint</span> <i class="fas fa-arrow-right ml-1"></i></a>
+        </div>
+        <div class="arc-card p-5">
+          <div class="arc-card-image-frame mb-4 h-52 bg-slate-700/20 flex items-center justify-center text-slate-500">
+            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&h=400&fit=crop" alt="Zen Pavilion" class="w-full h-full object-cover">
+          </div>
+          <span class="arc-badge mb-2 inline-block" data-i18n="search.style.minimalist">Minimalist</span>
+          <h3 class="text-xl font-semibold mb-1" data-i18n="featured.card3.title">Zen Pavilion</h3>
+          <p class="text-sm text-[var(--arc-text-secondary)] mb-3" data-i18n="featured.card3.specs">3 BR · 2,900 sq ft · Japanese Garden · Passive Cooling</p>
+          <div class="flex items-center gap-1 text-amber-500 text-sm mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span class="text-[var(--arc-text-secondary)] ml-1" data-i18n="featured.card3.reviews">(31 reviews)</span></div>
+          <a href="design-single.html?id=zen" class="text-gold text-sm font-medium hover:underline"><span data-i18n="featured.card3.action">View Blueprint</span> <i class="fas fa-arrow-right ml-1"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="arc-section relative z-10">
+    <div class="arc-container">
+      <div class="flex items-end justify-between mb-12">
+        <div>
+          <h2 class="section-title" data-i18n="architects.title">Master <span class="gold-text">Architects</span></h2>
+          <p class="section-subtitle" data-i18n="architects.subtitle">Meet the visionary minds behind our most celebrated residential projects worldwide.</p>
+        </div>
+        <a href="architects.html" class="btn-primary px-6 py-2.5 text-sm whitespace-nowrap"><span data-i18n="architects.meetAll">Meet All</span> <i class="fas fa-arrow-right ml-2"></i></a>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="arc-card p-5 text-center">
+          <div class="w-20 h-20 rounded-full mx-auto mb-4 overflow-hidden border-2 border-gold"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop" alt="Leandro Costa" class="w-full h-full object-cover"></div>
+          <h3 class="font-semibold" data-i18n="architects.card1.name">Leandro Costa</h3>
+          <p class="text-xs text-[var(--arc-text-secondary)] mb-2" data-i18n="architects.card1.role">Principal Architect — 22 yrs</p>
+          <div class="flex items-center justify-center gap-1 text-amber-500 text-sm mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="text-xs text-[var(--arc-text-secondary)]" data-i18n="architects.card1.stats">187 projects · Milan &amp; Barcelona</p>
+        </div>
+        <div class="arc-card p-5 text-center">
+          <div class="w-20 h-20 rounded-full mx-auto mb-4 overflow-hidden border-2 border-gold"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop" alt="Sofia Chen" class="w-full h-full object-cover"></div>
+          <h3 class="font-semibold" data-i18n="architects.card2.name">Sofia Chen</h3>
+          <p class="text-xs text-[var(--arc-text-secondary)] mb-2" data-i18n="architects.card2.role">Lead Designer — 18 yrs</p>
+          <div class="flex items-center justify-center gap-1 text-amber-500 text-sm mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="text-xs text-[var(--arc-text-secondary)]" data-i18n="architects.card2.stats">143 projects · Singapore &amp; Tokyo</p>
+        </div>
+        <div class="arc-card p-5 text-center">
+          <div class="w-20 h-20 rounded-full mx-auto mb-4 overflow-hidden border-2 border-gold"><img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop" alt="Marcus Webb" class="w-full h-full object-cover"></div>
+          <h3 class="font-semibold" data-i18n="architects.card3.name">Marcus Webb</h3>
+          <p class="text-xs text-[var(--arc-text-secondary)] mb-2" data-i18n="architects.card3.role">Senior Architect — 25 yrs</p>
+          <div class="flex items-center justify-center gap-1 text-amber-500 text-sm mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="text-xs text-[var(--arc-text-secondary)]" data-i18n="architects.card3.stats">212 projects · London &amp; Dubai</p>
+        </div>
+        <div class="arc-card p-5 text-center">
+          <div class="w-20 h-20 rounded-full mx-auto mb-4 overflow-hidden border-2 border-gold"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop" alt="Aisha Patel" class="w-full h-full object-cover"></div>
+          <h3 class="font-semibold" data-i18n="architects.card4.name">Aisha Patel</h3>
+          <p class="text-xs text-[var(--arc-text-secondary)] mb-2" data-i18n="architects.card4.role">Sustainable Design Lead — 15 yrs</p>
+          <div class="flex items-center justify-center gap-1 text-amber-500 text-sm mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="text-xs text-[var(--arc-text-secondary)]" data-i18n="architects.card4.stats">98 projects · Mumbai &amp; Zurich</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="arc-section relative z-10">
+    <div class="arc-container">
+      <div class="flex items-end justify-between mb-12">
+        <div>
+          <h2 class="section-title" data-i18n="trends.title">Latest <span class="gold-text">Trends</span></h2>
+          <p class="section-subtitle" data-i18n="trends.subtitle">Explore the forefront of residential architecture — from passive solar design to biophilic living.</p>
+        </div>
+        <a href="blog.html" class="btn-primary px-6 py-2.5 text-sm whitespace-nowrap"><span data-i18n="trends.readAll">Read All</span> <i class="fas fa-arrow-right ml-2"></i></a>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="arc-card p-5">
+          <div class="arc-card-image-frame mb-4 h-44 bg-slate-700/20"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&h=350&fit=crop" alt="Sustainable Thermal Concrete" class="w-full h-full object-cover"></div>
+          <span class="arc-badge mb-2 inline-block" data-i18n="trends.card1.badge">Sustainable Materials</span>
+          <h3 class="text-lg font-semibold mb-2" data-i18n="trends.card1.title">Thermal Concrete: The Future of Passive Housing</h3>
+          <p class="text-sm text-[var(--arc-text-secondary)]" data-i18n="trends.card1.desc">How high-mass concrete envelopes reduce HVAC loads by up to 42% in Mediterranean climates.</p>
+        </div>
+        <div class="arc-card p-5">
+          <div class="arc-card-image-frame mb-4 h-44 bg-slate-700/20"><img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=600&h=350&fit=crop" alt="Biophilic Design" class="w-full h-full object-cover"></div>
+          <span class="arc-badge mb-2 inline-block" data-i18n="trends.card2.badge">Biophilic Design</span>
+          <h3 class="text-lg font-semibold mb-2" data-i18n="trends.card2.title">Bringing the Outdoors In: Biophilic Architecture</h3>
+          <p class="text-sm text-[var(--arc-text-secondary)]" data-i18n="trends.card2.desc">Integrating vertical gardens, natural ventilation shafts, and living walls into luxury residences.</p>
+        </div>
+        <div class="arc-card p-5">
+          <div class="arc-card-image-frame mb-4 h-44 bg-slate-700/20"><img src="https://images.unsplash.com/photo-1600607687644-c94bfe1a55f7?w=600&h=350&fit=crop" alt="Smart Home Integration" class="w-full h-full object-cover"></div>
+          <span class="arc-badge mb-2 inline-block" data-i18n="trends.card3.badge">Smart Technology</span>
+          <h3 class="text-lg font-semibold mb-2" data-i18n="trends.card3.title">IoT-Integrated Luxury: The Connected Villa</h3>
+          <p class="text-sm text-[var(--arc-text-secondary)]" data-i18n="trends.card3.desc">From KNX automation to adaptive lighting — how smart systems redefine modern living.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="arc-section relative z-10">
+    <div class="arc-container text-center">
+      <div class="arc-card p-12 max-w-4xl mx-auto">
+        <div class="glow-icon-container mx-auto mb-6"><i class="fas fa-drafting-compass"></i></div>
+        <h2 class="section-title text-3xl mb-4" data-i18n="cta.title">Ready to Build Your <span class="gold-text">Dream Home</span>?</h2>
+        <p class="section-subtitle mx-auto mb-8" data-i18n="cta.subtitle">Submit a design request and our architects will craft a custom solution tailored to your land, budget, and lifestyle.</p>
+        <div class="flex flex-wrap gap-4 justify-center">
+          <a href="wizard.html" class="btn-primary px-8 py-3 text-base"><i class="fas fa-pen-ruler mr-2"></i><span data-i18n="cta.startRequest">Start Design Request</span></a>
+          <a href="portfolio.html" class="btn-ghost px-8 py-3 text-base"><i class="fas fa-images mr-2"></i><span data-i18n="cta.browsePortfolio">Browse Portfolio</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="relative z-10 border-t border-[var(--arc-border)] py-10" style="background: var(--arc-surface);">
+  <div class="arc-container">
+    <div class="grid md:grid-cols-4 gap-8">
+      <div><a href="index.html" class="arc-logo text-xl mb-3 inline-block"><span>Arc</span>Studio</a><p class="text-sm text-[var(--arc-text-secondary)] mt-2" data-i18n="footer.desc">Premium architectural design studio specializing in luxury residential projects worldwide since 2012.</p></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.explore">Explore</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li><a href="portfolio.html" data-i18n="footer.explorePortfolio" class="hover:text-gold">Portfolio</a></li><li><a href="architects.html" data-i18n="footer.exploreArchitects" class="hover:text-gold">Architects</a></li><li><a href="pricing.html" data-i18n="footer.explorePricing" class="hover:text-gold">Pricing</a></li><li><a href="blog.html" data-i18n="footer.exploreBlog" class="hover:text-gold">Blog</a></li></ul></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.support">Support</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li><a href="#" data-i18n="footer.contactUs" class="hover:text-gold">Contact Us</a></li><li><a href="#" data-i18n="footer.faqs" class="hover:text-gold">FAQs</a></li><li><a href="#" data-i18n="footer.privacy" class="hover:text-gold">Privacy Policy</a></li><li><a href="#" data-i18n="footer.terms" class="hover:text-gold">Terms of Service</a></li></ul></div>
+      <div><h4 class="font-semibold mb-3" data-i18n="footer.contact">Contact</h4><ul class="space-y-2 text-sm text-[var(--arc-text-secondary)]"><li><i class="fas fa-map-marker-alt w-5 gold-text"></i> <span data-i18n="footer.address">42 Design District, Barcelona</span></li><li><i class="fas fa-phone w-5 gold-text"></i> <span data-i18n="footer.phone">+34 93 123 4567</span></li><li><i class="fas fa-envelope w-5 gold-text"></i> <span data-i18n="footer.email">hello@arcstudio.com</span></li></ul></div>
+    </div>
+    <div class="border-t border-[var(--arc-border)] mt-10 pt-6 text-center text-sm text-[var(--arc-text-secondary)]"><span data-i18n="footer.copyright">© 2024 ArcStudio. All rights reserved.</span></div>
+  </div>
+</footer>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
